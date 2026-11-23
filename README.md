@@ -321,11 +321,18 @@ Execution on board with root privileges :
 - arm NPU probe and run executor with "bad" seed:
 
 ```bash
+ssh root@192.168.137.50 '
 cd /sys/kernel/debug/tracing
 echo hwiotrace > current_tracer; echo > trace
 echo 1 > tracing_on; echo 102 > options/hwio_id_set_filter
 cd /home/orangepi/periscope
 ./executor bad_seed
+echo "EXIT=$?"
+echo "===== dmesg: fuzzing rows (injected value) ====="
+dmesg | grep -i "fuzzing" | head -15
+echo "===== dmesg: driver rknpu reactions ====="
+dmesg | grep -iE "rknpu|version|invalid|unsupport|error|fail" | grep -viE "khwio|hwiotrace|add_khwio" | tail -20
+'
 ```
 
 ## References
