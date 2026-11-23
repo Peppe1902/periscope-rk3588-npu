@@ -197,7 +197,12 @@ python3 ~/tirocinio/npu_test.py ~/tirocinio/rknn-toolkit2/rknn-toolkit-lite2/exa
 
 ## MMIO tracing
 
-All the debugfs operations require root privileges (`sudo -i`):
+All debugfs operations require root privileges. Access the board and open a root shell:
+
+```bash
+ssh orangepi@<board-ip>
+sudo -i
+```
 
 Tracer selection and probe inspection:
 ```bash
