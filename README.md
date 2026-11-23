@@ -12,6 +12,8 @@ Porting PeriScope (hardware↔driver MMIO fuzzer) to Linux 5.10 ARM64 to fuzz th
 
 # Setup 
 
+### First compilation
+
 ```bash
 sudo apt-get update
 sudo apt-get install -y git
@@ -26,7 +28,6 @@ The `orangepi-build` folder will contain:
 - `README.md`: orangepi-build documentation
 - `scripts`: General script for compiling linux images
 
-### First compilation
 1.	Run the `build.sh` script, remember to add sudo permission:
 ```bash
 sudo ./build.sh
@@ -66,7 +67,66 @@ sudo reboot
 
 ### Kernel configuration and patching 
 
-TO DO
+
+
+### RKNN-Toolkit2 setup
+
+1. Aggiorna sistema e installa git + pip3
+```bash
+sudo apt update
+sudo apt install git python3-pip -y
+```
+
+2. Crea cartella di lavoro e clona il repo ufficiale
+```bash
+mkdir -p ~/tirocinio
+cd ~/tirocinio
+git clone --depth=1 https://github.com/airockchip/rknn-toolkit2
+cd rknn-toolkit2
+```
+
+3. Controlla versione Python (serve per scegliere il .whl giusto)
+```bash
+python3 --version
+```
+
+4. Installa il pacchetto rknn-toolkit-lite2 (esempio per Python 3.10)
+```bash
+pip3 install rknn-toolkit-lite2/packages/rknn_toolkit_lite2-*-cp310-*aarch64.whl
+```
+
+5. Copia la libreria runtime NPU e aggiorna il linker
+```bash
+sudo cp rknpu2/runtime/Linux/librknn_api/aarch64/librknnrt.so /usr/lib/
+sudo ldconfig
+```
+
+6. Verifica installazione
+```bash
+python3 -c "from rknnlite.api import RKNNLite; print('OK')"
+ldconfig -p | grep rknnrt
+```
+
+7. Crea script di test
+```
+cat > ~/tirocinio/npu_test.py << 'EOF'
+import sys, numpy as np
+from rknnlite.api import RKNNLite
+MODEL = sys.argv[1]
+rknn = RKNNLite()
+assert rknn.load_rknn(MODEL) == 0, 'load_rknn fallito'
+assert rknn.init_runtime() == 0, 'init_runtime fallito'   # gira sulla NPU
+out = rknn.inference(inputs=[np.zeros((1,224,224,3), np.uint8)])
+print('INFERENZA OK - shape output:', [o.shape for o in out])
+rknn.release()
+EOF
+```
+
+8. Lancia il test con il modello resnet18 per RK3588
+```
+python3 ~/tirocinio/npu_test.py ~/tirocinio/rknn-toolkit2/rknn-toolkit-lite2/examples/resnet18/resnet18_for_rk3588.rknn
+```
+
 
 
 ## MMIO tracing
