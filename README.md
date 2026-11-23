@@ -104,6 +104,24 @@ grep -vE '^START|^END|^#' trace | head -40
 grep -vcE '^START|^END|^#' trace
 ```
 
+<img width="815" height="327" alt="image" src="https://github.com/user-attachments/assets/cacdb9a1-34dc-4dae-91a5-e9c54200a586" />
+
+The format of each row is:
+```bash
+R/W width timestamp map_id offset vaddr value PC
+```
+
+Example the first read:
+```bash
+R 4 4437.771051 3 0x0 0xffffffd0113a0000 0x46495245 0xffffffd0095ac9b8 0
+```
+- R = 4-byte read
+- offset 0x0 = first NPU register primo registro NPU
+- value `0x46495245` = "FIRE" (il magic/versione)
+- PC `0x…95ac9b8` = instruction in `rknpu_get_hw_version`
+
+The driver read the register at offset 0 and get the real value  `FIRE`.
+
 ```bash
 @inproceedings{song2019periscope,
   title =        {{PeriScope}: An Effective Probing and Fuzzing Framework for
