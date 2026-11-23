@@ -106,12 +106,22 @@ grep -vcE '^START|^END|^#' trace
 
 <img width="815" height="327" alt="image" src="https://github.com/user-attachments/assets/cacdb9a1-34dc-4dae-91a5-e9c54200a586" />
 
-The format of each row is:
+The format of each R/W row is:
+
 ```bash
 R/W width timestamp map_id offset vaddr value PC
 ```
 
-Example the first read:
+The format of each MAP (new MMIO region mapping) row is:
+
+```bash
+MAP  timestamp  map_id  0x0  vaddr  size  ctx  0x0  0
+```
+
+Example of MAP:
+MAP 4427.42 1 0x0 0xffffffd0113a0000 0x10000 0xc9440 0x0 0 → 64 KB region (0x10000), context 0xc9440.
+
+Example of read:
 ```bash
 R 4 4437.771051 3 0x0 0xffffffd0113a0000 0x46495245 0xffffffd0095ac9b8 0
 ```
