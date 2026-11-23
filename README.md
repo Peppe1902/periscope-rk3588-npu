@@ -72,15 +72,15 @@ Apply the PeriScope patch from the **kernel tree root**:
 
 ```bash
 cd /path/orangepi-build/kernel/orange-pi-5.10-rk35xx
-git apply --check  /path/to/periscope-rk3588-5.10-FULL-v2.patch   # dry-run (should be silent)
-git apply          /path/to/periscope-rk3588-5.10-FULL-v2.patch   # apply
+git apply --check  /path/to/periscope-rk3588-5.10-FULL.patch   # dry-run (should be silent)
+git apply          /path/to/periscope-rk3588-5.10-FULL.patch   # apply
 ```
 
 If the tree is not a git repo: 
 
 ```bash
 cd /path/orangepi-build/kernel/orange-pi-5.10-rk35xx
-patch -p1 < /path/to/periscope-rk3588-5.10-FULL-v2.patch
+patch -p1 < /path/to/periscope-rk3588-5.10-FULL.patch
 ```
 
 Enable CONFIG options:
