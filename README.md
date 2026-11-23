@@ -64,3 +64,13 @@ sudo reboot
 > If the reboot stops at `#obi` (bootloader u-boot), physically turn the board off or re-type `reboot` in the console.
 
 
+## MMIO tracing
+All the debugfs operations require root privileges (`sudo -i`):
+```bash
+cd /sys/kernel/debug/tracing
+echo hwiotrace > current_tracer
+cat current_tracer
+cat options/hwio_available_probes   # look for the row that starts with '102'
+dmesg | grep -i 'RKNPU\|npu@fdab'   # NPU init confirmation
+```
+
