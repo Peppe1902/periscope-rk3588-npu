@@ -114,6 +114,12 @@ sudo ./build.sh IGNORE_UPDATES=yes BOARD=orangepi5plus BRANCH=legacy \
 
 Transfer the `.deb` files generated at the end of the kernel compilation to the board and install them as described in the previous section.
 
+Access the board and run :
+ssh orangepi@
+uname -a        # deve mostrare la data di build di oggi
+cat /sys/kernel/debug/tracing/available_tracers   # deve contenere 'hwiotrace'
+
+
 ### RKNN-Toolkit2 setup
 
 These steps must be performed directly on the board (RK3588).
@@ -194,7 +200,7 @@ dmesg | grep -i 'RKNPU\|npu@fdab'   # NPU init confirmation
 ```
 
 
-Inference execution (not as root):
+Inference execution (**NOT AS ROOT**):
 ```bash
 su orangepi -c 'python3 ~/tirocinio/npu_test.py \
   ~/tirocinio/rknn-toolkit2/rknn-toolkit-lite2/examples/resnet18/resnet18_for_rk3588.rknn'
