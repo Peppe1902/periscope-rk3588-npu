@@ -282,6 +282,44 @@ echo "--- board alive? ---"; uptime
 
 TO DO 
 
+Executor compilation:
+```bash
+cd /path/periscope-npu/periscope
+CXX= /path/periscope-npu/orangepi-build/toolchains/gcc-arm-11.2-2022.02-x86_64-aarch64-none-linux-gnu/bin/aarch64-none-linux-gnu-g++
+"$CXX" -static -O2 -o bin/arm64/executor executor/executor.cc
+file bin/arm64/executor   # deve dire: ELF 64-bit ... ARM aarch64 ... statically linked
+```
+
+Push on board:
+
+```bash
+python3 host/cli.py push --executables
+# oppure diretto:
+scp bin/arm64/executor root@<board-ip>:/home/orangepi/periscope/executor
+```
+
+Starting from a real seed (12 byte: FIRE = 0x46495245, poi 0x00000000 e 0x00000200), the first value is replaced with the value `0xDEADBEEF`. The remaining bytes are not touched, so that the only corrupted register is the first one to be read.
+
+```bash
+cd ~/periscope-npu
+python3 -c "
+real=open('seeds_npu/ctx:0xc9400/size:12.00','rb').read()
+bad=bytes([0xDE,0xAD,0xBE,0xEF])+real[4:]
+open('/tmp/bad_seed','wb').write(bad)
+scp /tmp/bad_seed root@192.168.137.50:/home/orangepi/periscope/bad_seed
+```
+
+Execution on board with root privileges : 
+- arm NPU probe and run executor with "bad" seed:
+
+```bash
+cd /sys/kernel/debug/tracing
+echo hwiotrace > current_tracer; echo > trace
+echo 1 > tracing_on; echo 102 > options/hwio_id_set_filter
+cd /home/orangepi/periscope
+./executor bad_seed
+```
+
 ## References
 
 The following paper is referenced in this project:
