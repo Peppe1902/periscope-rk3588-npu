@@ -6,7 +6,7 @@ Porting PeriScope (hardware↔driver MMIO fuzzer) to Linux 5.10 ARM64 to fuzz th
 
 - Host: Ubuntu 22.04 LTS (e.g. a VMware virtual machine)
 - Build system : orangepi-build  with the `orange-pi-5.10-rk35xx` kernel tree (branch: legacy, rk3588)
-- `rknn-toolkit2` 
+- Inference Toolkit: `rknn-toolkit2` (for converting and running neural network models on Rockchip NPUs)
 
 
 
