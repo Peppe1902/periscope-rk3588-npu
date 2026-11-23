@@ -298,7 +298,7 @@ python3 host/cli.py push --executables
 scp bin/arm64/executor root@<board-ip>:/home/orangepi/periscope/executor
 ```
 
-Starting from a real seed (12 byte: FIRE = 0x46495245, poi 0x00000000 e 0x00000200), the first value is replaced with the value `0xDEADBEEF`. The remaining bytes are not touched, so that the only corrupted register is the first one to be read.
+Starting from a real seed (12 bytes: FIRE = 0x46495245, then 0x00000000 and 0x00000200), only the first value is replaced with `0xDEADBEEF`. The remaining bytes are left untouched, so that the only corrupted register is the first one read:
 
 ```bash
 cd ~/periscope-npu
@@ -306,6 +306,7 @@ python3 -c "
 real=open('seeds_npu/ctx:0xc9400/size:12.00','rb').read()
 bad=bytes([0xDE,0xAD,0xBE,0xEF])+real[4:]
 open('/tmp/bad_seed','wb').write(bad)
+"
 scp /tmp/bad_seed root@192.168.137.50:/home/orangepi/periscope/bad_seed
 ```
 
