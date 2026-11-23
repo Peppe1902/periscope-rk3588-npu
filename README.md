@@ -53,12 +53,21 @@ After compilation is finished, the `.debs` files will be generated in `/path/ora
 - `linux-image-legacy-rockchip-rk3588_1.2.2_arm64.deb`
 
 Transfer them to the board and install them:
+
+```bash
+scp linux-image-legacy-rockchip-rk3588_1.2.2_arm64.deb \
+    linux-dtb-legacy-rockchip-rk3588_1.2.2_arm64.deb \
+    linux-headers-legacy-rockchip-rk3588_1.2.2_arm64.deb \
+    root@192.168.137.50:/home/orangepi/
+```
+
 ```bash
 sudo dpkg -i /home/orangepi/tirocinio/linux-image-legacy-rockchip-rk3588_1.2.2_arm64.deb
 sudo dpkg -i /home/orangepi/tirocinio/linux-headers-legacy-rockchip-rk3588_1.2.2_arm64.deb
 sudo dpkg -i /home/orangepi/tirocinio/linux-dtb-legacy-rockchip-rk3588_1.2.2_arm64.deb
 sync
 ```
+
 Then restart the development board and then check whether the kernel-related modifications have taken effect.
 ```bash
 sudo reboot
