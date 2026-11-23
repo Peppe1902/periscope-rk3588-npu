@@ -55,6 +55,7 @@ After compilation is finished, the `.debs` files will be generated in `/path/ora
 Transfer them to the board and install them:
 
 ```bash
+cd /path/orangepi-build/outputs/debs
 scp linux-image-legacy-rockchip-rk3588_1.2.2_arm64.deb \
     linux-dtb-legacy-rockchip-rk3588_1.2.2_arm64.deb \
     linux-headers-legacy-rockchip-rk3588_1.2.2_arm64.deb \
