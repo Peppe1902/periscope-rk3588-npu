@@ -82,6 +82,8 @@ cd /path/orangepi-build/kernel/orange-pi-5.10-rk35xx
 patch -p1 < /path/to/periscope-rk3588-5.10-FULL-v2.patch
 ```
 
+Enable CONFIG options:
+
 ```bash
 cd /path/orangepi-build/kernel/orange-pi-5.10-rk35xx
 scripts/config --file ../../external/config/kernel/linux-rockchip-rk3588-legacy.config \
@@ -93,13 +95,14 @@ scripts/config --file ../../external/config/kernel/linux-rockchip-rk3588-legacy.
 ```
 
 Re-run build:
+
 ```bash
 cd /path/orangepi-build
 sudo ./build.sh IGNORE_UPDATES=yes BOARD=orangepi5plus BRANCH=legacy \
      BUILD_OPT=kernel KERNEL_CONFIGURE=no
 ```
 
-Transfer the .deb files generated at the end of the kernel compilation to the board and install them as described in the previous section.
+Transfer the `.deb` files generated at the end of the kernel compilation to the board and install them as described in the previous section.
 
 ### RKNN-Toolkit2 setup
 
