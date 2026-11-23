@@ -30,13 +30,20 @@ orangepi-build directory will contain:
 ```bash
 sudo ./build.sh
 ```
-2.	Select Kernel package, then press Enter
+2.	Select Kernel package, then press Enter:
+
 <img width="1004" height="203" alt="image" src="https://github.com/user-attachments/assets/30ef1e13-5b31-466a-a97d-be1a8c3df613" />
-3.	Then select the model of the development board
+
+4.	Then select the model of the development board:
+
 <img width="1004" height="504" alt="image" src="https://github.com/user-attachments/assets/9387fd86-06d1-4e9b-bcb6-1d07f48a678b" />
-4.	Then it will prompt whether to display the kernel configuration interface. If you do not need to modify the kernel configuration, select the first one. If you need to modify the kernel configuration, select the second one.
+
+6.	Then it will prompt whether to display the kernel configuration interface. If you do not need to modify the kernel configuration, select the first one. If you need to modify the kernel configuration, select the second one:
+
 <img width="1004" height="152" alt="image" src="https://github.com/user-attachments/assets/624aba34-01ff-46d3-87a4-ad13d8b562b3" />
-5.	If you choose to display the kernel configuration menu (the second option) in step 4), the kernel configuration interface opened by `make menuconfig` will pop up. In this case choose the option `legacy (old stable/legacy)` and after modifying the kernel configuration, save and exit. After exiting, the kernel source code will be compiled.
+
+7.	If you choose to display the kernel configuration menu (the second option) in step 4), the kernel configuration interface opened by `make menuconfig` will pop up. In this case choose the option `legacy (old stable/legacy)` and after modifying the kernel configuration, save and exit. After exiting, the kernel source code will be compiled.
+
 
 
 
