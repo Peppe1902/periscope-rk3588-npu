@@ -73,13 +73,15 @@ TO DO
 
 These steps must be performed directly on the board (RK3588).
 
-1. System update and and git + pip3 download:
+1. System update and installation of Git and pip3:
+
 ```bash
 sudo apt update
 sudo apt install git python3-pip -y
 ```
 
-2. Workdir creation and clone official repo:
+2. Working directory creation and cloning of the official repository:
+
 ```bash
 mkdir -p ~/tirocinio
 cd ~/tirocinio
@@ -87,17 +89,20 @@ git clone --depth=1 https://github.com/airockchip/rknn-toolkit2
 cd rknn-toolkit2
 ```
 
-3. Check Python version (it is needed to choose the right `.whl`):
+3. Check Python version (it is needed to select the correct `.whl` package):
+
 ```bash
 python3 --version
 ```
 
-4. Download rknn-toolkit-lite2 packet (example for Python 3.10):
+4. Install the rknn-toolkit-lite2 package (example for Python 3.10 on aarch64):
+
 ```bash
 pip3 install rknn-toolkit-lite2/packages/rknn_toolkit_lite2-*-cp310-*aarch64.whl
 ```
 
-5. Copy runtime NPU library and update the linker:
+5. Copy the NPU runtime library and update the dynamic linker cache:
+
 ```bash
 sudo cp rknpu2/runtime/Linux/librknn_api/aarch64/librknnrt.so /usr/lib/
 sudo ldconfig
@@ -109,7 +114,7 @@ python3 -c "from rknnlite.api import RKNNLite; print('OK')"
 ldconfig -p | grep rknnrt
 ```
 
-7. Test script creation
+7. Test script creation:
 ```
 cat > ~/tirocinio/npu_test.py << 'EOF'
 import sys, numpy as np
@@ -124,7 +129,8 @@ rknn.release()
 EOF
 ```
 
-8. Run test script with Resnet18 model for RK3588:
+8. Run the test script using the ResNet18 model for RK3588:
+
 ```
 python3 ~/tirocinio/npu_test.py ~/tirocinio/rknn-toolkit2/rknn-toolkit-lite2/examples/resnet18/resnet18_for_rk3588.rknn
 ```
