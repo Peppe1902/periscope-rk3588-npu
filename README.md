@@ -99,3 +99,15 @@ cd /sys/kernel/debug/tracing
 grep -vE '^START|^END|^#' trace | head -40
 grep -vcE '^START|^END|^#' trace
 ```
+
+
+@inproceedings{song2019periscope,
+  title =        {{PeriScope}: An Effective Probing and Fuzzing Framework for
+                  the Hardware-{OS} Boundary},
+  author =       {Song, Dokyung and Hetzelt, Felicitas and Das, Dipanjan and
+                  Spensky, Chad and Na, Yeoul and Volckaert, Stijn and Vigna,
+                  Giovanni and Kruegel, Christopher and Seifert, Jean-Pierre and
+                  Franz, Michael},
+  booktitle =    {Network and Distributed System Security Symposium (NDSS)},
+  year =         {2019}
+}
