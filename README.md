@@ -280,7 +280,12 @@ echo "--- board alive? ---"; uptime
 
 ## Running the first fuzzing experiment
 
-TO DO 
+
+Generate a seed with the following command:
+
+```bash
+python3 cli.py monitor --parse /path/periscope-npu/npu_trace_map.txt --generate-seed /path/periscope-npu/seeds_npu
+```
 
 Executor compilation:
 ```bash
