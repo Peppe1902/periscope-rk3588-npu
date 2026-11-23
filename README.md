@@ -47,9 +47,9 @@ sudo ./build.sh
 5.	If you choose to display the kernel configuration menu (the second option) in step 4), the kernel configuration interface opened by `make menuconfig` will pop up. In this case choose the option `legacy (old stable/legacy)` and after modifying the kernel configuration, save and exit. After exiting, the kernel source code will be compiled.
 
 After compilation is finished, the `.debs` files will be generated in `/path/orangepi-build/output/debs`:
--`linux-headers-legacy-rockchip-rk3588_1.2.2_arm64.deb`
--`linux-dtb-legacy-rockchip-rk3588_1.2.2_arm64.deb`
--`linux-image-legacy-rockchip-rk3588_1.2.2_arm64.deb`
+- `linux-headers-legacy-rockchip-rk3588_1.2.2_arm64.deb`
+- `linux-dtb-legacy-rockchip-rk3588_1.2.2_arm64.deb`
+- `linux-image-legacy-rockchip-rk3588_1.2.2_arm64.deb`
 
 Transfer them to the board and install them:
 ```bash
