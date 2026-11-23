@@ -122,6 +122,14 @@ R 4 4437.771051 3 0x0 0xffffffd0113a0000 0x46495245 0xffffffd0095ac9b8 0
 
 The driver read the register at offset 0 and get the real value  `FIRE`.
 
+To disable tracing (you must be root):
+```bash
+echo nop > /sys/kernel/debug/tracing/current_tracer
+echo "current_tracer=$(cat /sys/kernel/debug/tracing/current_tracer)"
+sleep 2
+echo "--- board alive? ---"; uptime
+```
+
 ```bash
 @inproceedings{song2019periscope,
   title =        {{PeriScope}: An Effective Probing and Fuzzing Framework for
