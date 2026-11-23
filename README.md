@@ -246,6 +246,9 @@ sleep 2
 echo "--- board alive? ---"; uptime
 ```
 
+## Running the first fuzzing experiment
+
+
 ```bash
 @inproceedings{song2019periscope,
   title =        {{PeriScope}: An Effective Probing and Fuzzing Framework for
