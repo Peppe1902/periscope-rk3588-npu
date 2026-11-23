@@ -118,7 +118,7 @@ Transfer the `.deb` files generated at the end of the kernel compilation to the 
 Access the board as root and run :
 
 ```bash
-ssh root@192.168.137.50
+ssh root@<board-ip>
 uname -a
 cat /sys/kernel/debug/tracing/available_tracers   # deve contenere 'hwiotrace'
 ```
@@ -126,6 +126,12 @@ cat /sys/kernel/debug/tracing/available_tracers   # deve contenere 'hwiotrace'
 ### RKNN-Toolkit2 setup
 
 These steps must be performed directly on the board (RK3588).
+
+Access the board via SSH:
+
+```bash
+ssh orangepi@<board-ip>
+```
 
 1. System update and installation of Git and pip3:
 
