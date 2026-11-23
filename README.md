@@ -63,7 +63,7 @@ Then restart the development board and then check whether the kernel-related mod
 sudo reboot
 ```
 > [!NOTE]
-> If the reboot stops at `#obi` (bootloader u-boot), physically turn the board off or re-type `reboot` in the console.
+> If the reboot stops at `#obi` (bootloader u-boot), physically turn the board off and on or re-type `reboot` in the console.
 
 ### Kernel configuration and patching 
 
