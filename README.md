@@ -93,7 +93,7 @@ grep '^102 ' options/hwio_available_probes   # STATE must be equal to TRACING
 
 ```
 
-The R/W events appear in trace file in mmiotrace format (with rows that start with R or W). The START/END rows are contexts markes instead (they must be filtered):
+The `R/W` events appear in the trace file in `mmiotrace` format (with rows starting with R or W). The `START/END` rows are context markers instead (they must be filtered out).
 ```bash
 cd /sys/kernel/debug/tracing
 grep -vE '^START|^END|^#' trace | head -40
