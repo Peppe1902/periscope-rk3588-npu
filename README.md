@@ -15,6 +15,8 @@ Porting PeriScope (hardware↔driver MMIO fuzzer) to Linux 5.10 ARM64 to fuzz th
 
 ### First compilation
 
+On PC host:
+
 ```bash
 sudo apt-get update
 sudo apt-get install -y git
