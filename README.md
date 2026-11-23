@@ -123,7 +123,7 @@ Access the board as root and run :
 ```bash
 ssh root@<board-ip>
 uname -a
-cat /sys/kernel/debug/tracing/available_tracers   # deve contenere 'hwiotrace'
+cat /sys/kernel/debug/tracing/available_tracers   # must be shown 'hwiotrace'
 ```
 
 ### RKNN-Toolkit2 setup
