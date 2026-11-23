@@ -317,8 +317,7 @@ scp /tmp/bad_seed root@192.168.137.50:/home/orangepi/periscope/bad_seed
 ssh root@192.168.137.50 'xxd /home/orangepi/periscope/bad_seed'
 ```
 
-Execution on board with root privileges : 
-- arm NPU probe and run executor with "bad" seed:
+Execution on board with root privileges : arm NPU probe and run executor with "bad" seed:
 
 ```bash
 ssh root@192.168.137.50 '
