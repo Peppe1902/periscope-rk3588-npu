@@ -128,11 +128,11 @@ Example of read:
 R 4 4437.771051 3 0x0 0xffffffd0113a0000 0x46495245 0xffffffd0095ac9b8 0
 ```
 - R = 4-byte read
-- offset 0x0 = first NPU register primo registro NPU
-- value `0x46495245` = "FIRE" (il magic/versione)
+- offset 0x0 = first NPU register
+- value `0x46495245` = "FIRE" (magic/version)
 - PC `0x…95ac9b8` = instruction in `rknpu_get_hw_version`
 
-The driver read the register at offset 0 and get the real value  `FIRE`.
+The driver reads the register at offset 0 and gets the real value  `FIRE`.
 
 To disable tracing (you must be root):
 ```bash
