@@ -55,23 +55,24 @@ After compilation is finished, the `.debs` files will be generated in `/path/ora
 Transfer them to the board and install them:
 
 ```bash
-cd /path/orangepi-build/outputs/debs
+cd /path/orangepi-build/output/debs
 scp linux-image-legacy-rockchip-rk3588_1.2.2_arm64.deb \
     linux-dtb-legacy-rockchip-rk3588_1.2.2_arm64.deb \
     linux-headers-legacy-rockchip-rk3588_1.2.2_arm64.deb \
-    root@192.168.137.50:/home/orangepi/
+    root@<board-ip>:/home/orangepi/
 ```
 
 ```bash
-sudo dpkg -i /home/orangepi/tirocinio/linux-image-legacy-rockchip-rk3588_1.2.2_arm64.deb
-sudo dpkg -i /home/orangepi/tirocinio/linux-headers-legacy-rockchip-rk3588_1.2.2_arm64.deb
-sudo dpkg -i /home/orangepi/tirocinio/linux-dtb-legacy-rockchip-rk3588_1.2.2_arm64.deb
+ssh root@<board-ip>
+dpkg -i /home/orangepi/linux-image-legacy-rockchip-rk3588_1.2.2_arm64.deb
+dpkg -i /home/orangepi/linux-headers-legacy-rockchip-rk3588_1.2.2_arm64.deb
+dpkg -i /home/orangepi/linux-dtb-legacy-rockchip-rk3588_1.2.2_arm64.deb
 sync
 ```
 
 Then restart the development board and then check whether the kernel-related modifications have taken effect.
 ```bash
-sudo reboot
+reboot
 ```
 > [!NOTE]
 > If the reboot stops at `#obi` (bootloader u-boot), physically turn the board off and on or re-type `reboot` in the console.
