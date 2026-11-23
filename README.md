@@ -63,6 +63,10 @@ sudo reboot
 > [!NOTE]
 > If the reboot stops at `#obi` (bootloader u-boot), physically turn the board off or re-type `reboot` in the console.
 
+### Kernel configuration and patching 
+
+TO DO
+
 
 ## MMIO tracing
 
