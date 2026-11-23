@@ -100,7 +100,7 @@ grep -vE '^START|^END|^#' trace | head -40
 grep -vcE '^START|^END|^#' trace
 ```
 
-
+```bash
 @inproceedings{song2019periscope,
   title =        {{PeriScope}: An Effective Probing and Fuzzing Framework for
                   the Hardware-{OS} Boundary},
@@ -111,3 +111,4 @@ grep -vcE '^START|^END|^#' trace
   booktitle =    {Network and Distributed System Security Symposium (NDSS)},
   year =         {2019}
 }
+```
