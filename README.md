@@ -18,7 +18,7 @@ sudo apt install -y git wget curl rsync sudo bc bison flex build-essential gcc g
 git clone https://github.com/orangepi-xunlong/orangepi-build.git -b next
 ```
 
-orangepi-build directory will contain:
+The `orangepi-build` folder will contain:
 -	`build.sh`: Compile the startup script
 -	`external`: Contains the configuration files needed to compile the image, specific scripts, and the source code of some programs, etc.
 - `LICENSE`: GPL 2 license file
@@ -34,15 +34,15 @@ sudo ./build.sh
 
 <img width="1004" height="203" alt="image" src="https://github.com/user-attachments/assets/30ef1e13-5b31-466a-a97d-be1a8c3df613" />
 
-4.	Then select the model of the development board:
+3.	Then select the model of the development board:
 
 <img width="1004" height="504" alt="image" src="https://github.com/user-attachments/assets/9387fd86-06d1-4e9b-bcb6-1d07f48a678b" />
 
-6.	Then it will prompt whether to display the kernel configuration interface. If you do not need to modify the kernel configuration, select the first one. If you need to modify the kernel configuration, select the second one:
+4.	Then it will prompt whether to display the kernel configuration interface. If you do not need to modify the kernel configuration, select the first one. If you need to modify the kernel configuration, select the second one:
 
 <img width="1004" height="152" alt="image" src="https://github.com/user-attachments/assets/624aba34-01ff-46d3-87a4-ad13d8b562b3" />
 
-7.	If you choose to display the kernel configuration menu (the second option) in step 4), the kernel configuration interface opened by `make menuconfig` will pop up. In this case choose the option `legacy (old stable/legacy)` and after modifying the kernel configuration, save and exit. After exiting, the kernel source code will be compiled.
+5.	If you choose to display the kernel configuration menu (the second option) in step 4), the kernel configuration interface opened by `make menuconfig` will pop up. In this case choose the option `legacy (old stable/legacy)` and after modifying the kernel configuration, save and exit. After exiting, the kernel source code will be compiled.
 
 
 
