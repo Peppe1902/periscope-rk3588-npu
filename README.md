@@ -25,7 +25,7 @@ orangepi-build directory will contain:
 - `README.md`: orangepi-build documentation
 - `scripts`: General script for compiling linux images
 
-Compile the linux kernel
+### First compilation
 1.	Run the `build.sh` script, remember to add sudo permission
 `bash
 sudo ./build.sh
