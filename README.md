@@ -26,10 +26,10 @@ orangepi-build directory will contain:
 - `scripts`: General script for compiling linux images
 
 ### First compilation
-1.	Run the `build.sh` script, remember to add sudo permission
-`bash
+1.	Run the `build.sh` script, remember to add sudo permission:
+```bash
 sudo ./build.sh
-`
+```
 2.	Select Kernel package, then press Enter
 <img width="1004" height="203" alt="image" src="https://github.com/user-attachments/assets/30ef1e13-5b31-466a-a97d-be1a8c3df613" />
 3.	Then select the model of the development board
