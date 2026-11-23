@@ -70,7 +70,7 @@ sudo reboot
 Apply the PeriScope patch from the **kernel tree root**:
 
 ```bash
-cd kernel/orange-pi-5.10-rk35xx
+cd /path/orangepi-build/kernel/orange-pi-5.10-rk35xx
 git apply --check  /path/to/periscope-rk3588-5.10-FULL-v2.patch   # dry-run (should be silent)
 git apply          /path/to/periscope-rk3588-5.10-FULL-v2.patch   # apply
 ```
@@ -78,8 +78,28 @@ git apply          /path/to/periscope-rk3588-5.10-FULL-v2.patch   # apply
 If the tree is not a git repo: 
 
 ```bash
+cd /path/orangepi-build/kernel/orange-pi-5.10-rk35xx
 patch -p1 < /path/to/periscope-rk3588-5.10-FULL-v2.patch
 ```
+
+```bash
+cd /path/orangepi-build/kernel/orange-pi-5.10-rk35xx
+scripts/config --file ../../external/config/kernel/linux-rockchip-rk3588-legacy.config \
+  --enable CONFIG_KCOV --enable CONFIG_DEBUG_INFO \
+  --enable CONFIG_KASAN --enable CONFIG_KASAN_GENERIC --enable CONFIG_KASAN_OUTLINE \
+  --enable CONFIG_DEBUG_KMEMLEAK \
+  --enable CONFIG_HWIOTRACE --enable CONFIG_HWIOFUZZ \
+  --enable CONFIG_KHWIO_MMIO --enable CONFIG_KHWIO_STREAMING_DMA --enable CONFIG_KHWIO_CONSISTENT_DMA
+```
+
+Re-run build:
+```bash
+cd /path/orangepi-build
+sudo ./build.sh IGNORE_UPDATES=yes BOARD=orangepi5plus BRANCH=legacy \
+     BUILD_OPT=kernel KERNEL_CONFIGURE=no
+```
+
+Transfer the .deb files generated at the end of the kernel compilation to the board and install them as described in the previous section.
 
 ### RKNN-Toolkit2 setup
 
