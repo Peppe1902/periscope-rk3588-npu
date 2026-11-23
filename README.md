@@ -284,15 +284,17 @@ echo "--- board alive? ---"; uptime
 Generate a seed with the following command:
 
 ```bash
+cd /path/periscope-npu/periscope/host/
 python3 cli.py monitor --parse /path/periscope-npu/npu_trace_map.txt --generate-seed /path/periscope-npu/seeds_npu
 ```
 
-Executor compilation:
+Executor cross-compilation:
+
 ```bash
 cd /path/periscope-npu/periscope
 CXX= /path/periscope-npu/orangepi-build/toolchains/gcc-arm-11.2-2022.02-x86_64-aarch64-none-linux-gnu/bin/aarch64-none-linux-gnu-g++
 "$CXX" -static -O2 -o bin/arm64/executor executor/executor.cc
-file bin/arm64/executor   # deve dire: ELF 64-bit ... ARM aarch64 ... statically linked
+file bin/arm64/executor   # must show ELF 64-bit ... ARM aarch64 ... statically linked
 ```
 
 Push on board:
@@ -303,7 +305,7 @@ python3 host/cli.py push --executables
 scp bin/arm64/executor root@<board-ip>:/home/orangepi/periscope/executor
 ```
 
-Starting from a real seed (12 bytes: FIRE = 0x46495245, then 0x00000000 and 0x00000200), only the first value is replaced with `0xDEADBEEF`. The remaining bytes are left untouched, so that the only corrupted register is the first one read:
+Starting from the real seed previously generated (12 bytes: FIRE = 0x46495245, then 0x00000000 and 0x00000200), only the first value is replaced with `0xDEADBEEF`. The remaining bytes are left untouched, so that the only corrupted register is the first one read:
 
 ```bash
 cd ~/periscope-npu
