@@ -308,20 +308,20 @@ scp bin/arm64/executor root@<board-ip>:/home/orangepi/periscope/executor
 Starting from the real seed previously generated (12 bytes: FIRE = 0x46 49 52 45, then 0x00000000 and 0x00000200), only the first value is replaced with `0xDEADBEEF`. The remaining bytes are left untouched, so that the only corrupted register is the first one read:
 
 ```bash
-cd /home/periscope-npu
+cd /path/periscope-npu
 python3 -c "
 real=open('seeds_npu/ctx:0xc9400/size:12.00','rb').read()
 bad=bytes([0xDE,0xAD,0xBE,0xEF])+real[4:]
 open('/tmp/bad_seed','wb').write(bad)
 "
-scp /tmp/bad_seed root@192.168.137.50:/home/orangepi/periscope/bad_seed
-ssh root@192.168.137.50 'xxd /home/orangepi/periscope/bad_seed'
+scp /tmp/bad_seed root@<board-ip>:/home/orangepi/periscope/bad_seed
+ssh root@<board-ip0 'xxd /home/orangepi/periscope/bad_seed'
 ```
 
 Execution on board with root privileges : arm NPU probe and run executor with "bad" seed:
 
 ```bash
-ssh root@192.168.137.50 '
+ssh root@<board-ip> '
 cd /sys/kernel/debug/tracing
 echo hwiotrace > current_tracer; echo > trace
 echo 1 > tracing_on; echo 102 > options/hwio_id_set_filter
