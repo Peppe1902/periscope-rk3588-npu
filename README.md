@@ -216,13 +216,6 @@ cat options/hwio_available_probes   # look for the row that starts with '102'
 dmesg | grep -i 'RKNPU\|npu@fdab'   # NPU init confirmation
 ```
 
-
-Inference execution (**NOT AS ROOT**):
-```bash
-su orangepi -c 'python3 ~/tirocinio/npu_test.py \
-  ~/tirocinio/rknn-toolkit2/rknn-toolkit-lite2/examples/resnet18/resnet18_for_rk3588.rknn'
-```
-
 Probe NPU arming:
 ```bash
 echo > trace            # empty buffer
@@ -232,6 +225,13 @@ dmesg | tail -8         # rows 'add_khwio_fault_page f->addr=...' should be disp
 grep '^102 ' options/hwio_available_probes   # STATE must be equal to TRACING
 
 ```
+
+Inference execution (**NOT AS ROOT**):
+```bash
+su orangepi -c 'python3 ~/tirocinio/npu_test.py \
+  ~/tirocinio/rknn-toolkit2/rknn-toolkit-lite2/examples/resnet18/resnet18_for_rk3588.rknn'
+```
+
 
 The `R/W` events appear in the trace file in `mmiotrace` format (with rows starting with R or W). The `START/END` rows are context markers instead (they must be filtered out).
 ```bash
