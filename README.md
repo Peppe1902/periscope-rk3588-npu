@@ -315,7 +315,7 @@ bad=bytes([0xDE,0xAD,0xBE,0xEF])+real[4:]
 open('/tmp/bad_seed','wb').write(bad)
 "
 scp /tmp/bad_seed root@<board-ip>:/home/orangepi/periscope/bad_seed
-ssh root@<board-ip0 'xxd /home/orangepi/periscope/bad_seed'
+ssh root@<board-ip> 'xxd /home/orangepi/periscope/bad_seed'
 ```
 
 Execution on board with root privileges : arm NPU probe and run executor with "bad" seed:
