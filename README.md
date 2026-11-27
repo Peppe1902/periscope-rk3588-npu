@@ -216,6 +216,16 @@ cat options/hwio_available_probes   # look for the row that starts with '102'
 dmesg | grep -i 'RKNPU\|npu@fdab'   # NPU init confirmation
 ```
 
+After tracer selection, only the CPU 0 should be active:
+
+```bash
+cat /sys/devices/system/cpu/online
+```
+
+```bash
+0
+```
+
 Probe NPU arming:
 ```bash
 echo > trace            # empty buffer
