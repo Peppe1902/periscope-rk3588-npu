@@ -65,16 +65,16 @@ scp linux-image-legacy-rockchip-rk3588_1.2.2_arm64.deb \
 ```
 
 ```bash
-ssh root@<board-ip>
-dpkg -i /home/orangepi/linux-image-legacy-rockchip-rk3588_1.2.2_arm64.deb
-dpkg -i /home/orangepi/linux-headers-legacy-rockchip-rk3588_1.2.2_arm64.deb
-dpkg -i /home/orangepi/linux-dtb-legacy-rockchip-rk3588_1.2.2_arm64.deb
+ssh orangepi@<board-ip>
+sudo dpkg -i /home/orangepi/linux-image-legacy-rockchip-rk3588_1.2.2_arm64.deb
+sudo dpkg -i /home/orangepi/linux-headers-legacy-rockchip-rk3588_1.2.2_arm64.deb
+sudo dpkg -i /home/orangepi/linux-dtb-legacy-rockchip-rk3588_1.2.2_arm64.deb
 sync
 ```
 
 Then restart the development board and then check whether the kernel-related modifications have taken effect.
 ```bash
-reboot
+sudo reboot
 ```
 > [!NOTE]
 > If the reboot stops at `#obi` (bootloader u-boot), physically turn the board off and on or try re-typing `reboot` in the console.
