@@ -7,7 +7,7 @@ Porting PeriScope (hardware↔driver MMIO fuzzer) to Linux 5.10 ARM64 to fuzz th
 - Host: Ubuntu 22.04 LTS
 - Orange Pi 5 Plus board (Rockchip RK3588)
 - microSD card (≥ 32 GB) with Orange Pi Ubuntu Jammy (headless) flashed, kernel 5.10.160-rockchip-rk3588
-- SSH access to the board (host and board on the same network); root SSH login must be enabled on the board, so the host can run `ssh root@<board-ip>`
+- SSH access to the board (host and board on the same network); root SSH login must be enabled on the board, so the host can also run `ssh root@<board-ip>` access the board as root.
 - 5V/4A USB-C power supply (Orange Pi 5 Plus official spec)
 - (recommended) USB-to-TTL serial (UART) adapter — serial console for boot logs and kernel panics
 
