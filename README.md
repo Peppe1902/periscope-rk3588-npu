@@ -219,11 +219,7 @@ dmesg | grep -i 'RKNPU\|npu@fdab'   # NPU init confirmation
 After tracer selection, only the CPU 0 should be active:
 
 ```bash
-cat /sys/devices/system/cpu/online
-```
-
-```bash
-0
+cat /sys/devices/system/cpu/online #0 should be displayed
 ```
 
 Probe NPU arming:
@@ -292,11 +288,7 @@ echo "--- board alive? ---"; uptime
 After the tracing has been disabled, all the cores should be active:
 
 ```bash
-cat /sys/devices/system/cpu/online
-```
-
-```bash
-0-7
+cat /sys/devices/system/cpu/online #0-7 should be displayed
 ```
 
 ## Running the first fuzzing experiment
