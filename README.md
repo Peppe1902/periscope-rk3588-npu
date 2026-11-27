@@ -4,7 +4,7 @@ Porting PeriScope (hardware↔driver MMIO fuzzer) to Linux 5.10 ARM64 to fuzz th
 
 ## Requirements
 
-- Host: Ubuntu 22.04 LTS (e.g. a VMware virtual machine; 4 cores, 8 GB RAM and 100 GB disk are enough)
+- Host: Ubuntu 22.04 LTS
 - Orange Pi 5 Plus board (Rockchip RK3588)
 - microSD card (≥ 32 GB) with Orange Pi Ubuntu Jammy (headless) flashed, kernel 5.10.160-rockchip-rk3588
 - SSH access to the board (host and board on the same network); root SSH login must be enabled on the board, so the host can run `ssh root@<board-ip>`
