@@ -272,6 +272,7 @@ The driver reads the register at offset 0 and gets the real value  `FIRE`.
 
 To disable tracing (you must be root):
 ```bash
+echo 0 > tracing_on
 echo nop > /sys/kernel/debug/tracing/current_tracer
 echo "current_tracer=$(cat /sys/kernel/debug/tracing/current_tracer)"
 sleep 2
