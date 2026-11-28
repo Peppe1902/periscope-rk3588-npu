@@ -308,9 +308,10 @@ Cross-compile the executor:
 
 ```bash
 cd ~/periscope-npu/periscope
-CXX= ~/periscope-npu/orangepi-build/toolchains/gcc-arm-11.2-2022.02-x86_64-aarch64-none-linux-gnu/bin/aarch64-none-linux-gnu-g++ 
+mkdir -p bin/arm64
+CXX=~/periscope-npu/orangepi-build/toolchains/gcc-arm-11.2-2022.02-x86_64-aarch64-none-linux-gnu/bin/aarch64-none-linux-gnu-g++
 "$CXX" -static -O2 -o bin/arm64/executor executor/executor.cc
-file bin/arm64/executor   # must show ELF 64-bit ... ARM aarch64 ... statically linked
+file bin/arm64/executor   # deve dire ELF 64-bit ... ARM aarch64 ... statically linked
 ```
 
 Push on board:
