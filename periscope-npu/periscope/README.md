@@ -64,6 +64,6 @@ python host/cli.py push --seed <SEED_DIR>
 ### Starting automated fuzzing
 
 ```bash
-# create CONFIG_FILE for your needs (see default.cfg)
+# create CONFIG_FILE for your needs (see orangepi.cfg)
 python host/manager.py --config <CONFIG_FILE>
 ```
