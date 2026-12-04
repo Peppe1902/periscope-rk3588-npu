@@ -12,7 +12,7 @@
 
 #### Building and flashing boot image
 
-- Get kernel source code and apply our [patches](linux)
+- Get kernel source code and apply the [patches](linux) (follow the `README` located in `periscope-npu` directory)
 - Make sure to have the following config options set
 
     ```
