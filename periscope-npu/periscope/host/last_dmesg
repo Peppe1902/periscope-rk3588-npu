@@ -1,0 +1,1414 @@
+[    8.946873] Booting Linux on physical CPU 0x0000000000 [0x412fd050]
+[    8.946972] Linux version 5.10.160-rockchip-rk3588 (root@giuseppe-virtual-machine) (aarch64-none-linux-gnu-gcc (GNU Toolchain for the Arm Architecture 11.2-2022.02 (arm-11.14)) 11.2.1 20220111, GNU ld (GNU Toolchain for the Arm Architecture 11.2-2022.02 (arm-11.14)) 2.37.20220122) #1.2.2 SMP Fri Nov 27 11:44:51 CET 2026
+[    9.170085] Machine model: RK3588 OPi 5 Plus
+[    9.171638] efi: UEFI not found.
+[    9.258965] OF: fdt: Reserved memory: failed to reserve memory for node 'drm-logo@00000000': base 0x0000000000000000, size 0 MiB
+[    9.259233] OF: fdt: Reserved memory: failed to reserve memory for node 'drm-cubic-lut@00000000': base 0x0000000000000000, size 0 MiB
+[    9.260521] Reserved memory: bypass cma node, using cmdline CMA params instead
+[    9.260592] OF: reserved mem: node cma compatible matching fail
+[   10.898548] Zone ranges:
+[   10.898582]   DMA      [mem 0x0000000000200000-0x00000000ffffffff]
+[   10.898636]   DMA32    empty
+[   10.898675]   Normal   [mem 0x0000000100000000-0x00000003ffefffff]
+[   10.898725] Movable zone start for each node
+[   10.898746] Early memory node ranges
+[   10.898779]   node   0: [mem 0x0000000000200000-0x00000000efffffff]
+[   10.898825]   node   0: [mem 0x0000000100000000-0x00000003fbffffff]
+[   10.898893]   node   0: [mem 0x00000003fc500000-0x00000003ffefffff]
+[   10.898931] Initmem setup node 0 [mem 0x0000000000200000-0x00000003ffefffff]
+[   10.898967] On node 0 totalpages: 4126720
+[   10.898997]   DMA zone: 15352 pages used for memmap
+[   10.899023]   DMA zone: 0 pages reserved
+[   10.899054]   DMA zone: 982528 pages, LIFO batch:63
+[   10.899089]   Normal zone: 49148 pages used for memmap
+[   10.899119]   Normal zone: 3144192 pages, LIFO batch:63
+[   12.661508] On node 0, zone Normal: 256 pages in unavailable ranges
+[   12.661763] cma: Reserved 128 MiB at 0x00000000e8000000
+[   59.919914] kasan: KernelAddressSanitizer initialized
+[   59.921322] psci: probing for conduit method from DT.
+[   59.921364] psci: PSCIv1.1 detected in firmware.
+[   59.921388] psci: Using standard PSCI v0.2 function IDs
+[   59.921414] psci: MIGRATE_INFO_TYPE not supported.
+[   59.921442] psci: SMC Calling Convention v1.2
+[   59.923086] percpu: Embedded 32 pages/cpu s94056 r8192 d28824 u131072
+[   59.923577] pcpu-alloc: s94056 r8192 d28824 u131072 alloc=32*4096
+[   59.923617] pcpu-alloc: [0] 0 [0] 1 [0] 2 [0] 3 [0] 4 [0] 5 [0] 6 [0] 7 
+[   59.925034] Detected VIPT I-cache on CPU0
+[   59.925340] CPU features: detected: GIC system register CPU interface
+[   59.925370] CPU features: detected: Virtualization Host Extensions
+[   59.925422] CPU features: detected: ARM errata 1165522, 1319367, or 1530923
+[   59.925479] alternatives: patching kernel code
+[   59.927834] Built 1 zonelists, mobility grouping on.  Total pages: 4062220
+[   59.927912] Kernel command line: root=UUID=3ab40e80-4239-4764-b8ff-c58ee0759ad8 rootwait rootfstype=ext4 splash=verbose console=ttyS2,1500000 console=tty1 consoleblank=0 loglevel=1 ubootpart=1af5d396-7e1f-7e40-bb91-af7c495a0115 usb-storage.quirks= cma=128M  cgroup_enable=cpuset cgroup_memory=1 cgroup_enable=memory swapaccount=1
+[   59.935571] Dentry cache hash table entries: 2097152 (order: 12, 16777216 bytes, linear)
+[   59.937059] Inode-cache hash table entries: 1048576 (order: 11, 8388608 bytes, linear)
+[   59.937099] mem auto-init: stack:off, heap alloc:off, heap free:off
+[   59.955123] software IO TLB: mapped [mem 0x00000000e4000000-0x00000000e8000000] (64MB)
+[   61.827702] Memory: 13801184K/16506880K available (27648K kernel code, 12290K rwdata, 12380K rodata, 17728K init, 11232K bss, 2574624K reserved, 131072K cma-reserved)
+[   61.832404] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=8, Nodes=1
+[   61.833996] ftrace: allocating 69392 entries in 272 pages
+[   62.475765] ftrace: allocated 272 pages with 2 groups
+[   62.481665] rcu: Hierarchical RCU implementation.
+[   62.481691] rcu: 	RCU event tracing is enabled.
+[   62.481715] 	Rude variant of Tasks RCU enabled.
+[   62.481737] 	Tracing variant of Tasks RCU enabled.
+[   62.481765] rcu: RCU calculated value of scheduler-enlistment delay is 30 jiffies.
+[   62.804465] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[   62.833369] GICv3: GIC: Using split EOI/Deactivate mode
+[   62.833400] GICv3: 480 SPIs implemented
+[   62.833424] GICv3: 0 Extended SPIs implemented
+[   62.833948] GICv3: Distributor has no Range Selector support
+[   62.833983] GICv3: 16 PPIs implemented
+[   62.834061] GICv3: CPU0: found redistributor 0 region 0:0x00000000fe680000
+[   62.838713] ITS [mem 0xfe640000-0xfe65ffff]
+[   62.838974] ITS@0x00000000fe640000: allocated 8192 Devices @1009b0000 (indirect, esz 8, psz 64K, shr 0)
+[   62.839101] ITS@0x00000000fe640000: allocated 32768 Interrupt Collections @1009c0000 (flat, esz 2, psz 64K, shr 0)
+[   62.839210] ITS: using cache flushing for cmd queue
+[   62.839989] ITS [mem 0xfe660000-0xfe67ffff]
+[   62.840237] ITS@0x00000000fe660000: allocated 8192 Devices @1009e0000 (indirect, esz 8, psz 64K, shr 0)
+[   62.840362] ITS@0x00000000fe660000: allocated 32768 Interrupt Collections @1009f0000 (flat, esz 2, psz 64K, shr 0)
+[   62.840468] ITS: using cache flushing for cmd queue
+[   62.842727] GICv3: using LPI property table @0x0000000100a00000
+[   62.843195] GIC: using cache flushing for LPI property table
+[   62.843264] GICv3: CPU0: using allocated LPI pending table @0x0000000100a10000
+[   63.743270] arch_timer: cp15 timer(s) running at 24.00MHz (phys).
+[   63.743321] clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0x588fe9dc0, max_idle_ns: 440795202592 ns
+[   63.743366] sched_clock: 56 bits at 24MHz, resolution 41ns, wraps every 4398046511097ns
+[   63.759141] Console: colour dummy device 80x25
+[   63.759444] printk: console [tty1] enabled
+[   63.760152] Calibrating delay loop (skipped), value calculated using timer frequency.. 48.00 BogoMIPS (lpj=80000)
+[   63.760210] pid_max: default: 32768 minimum: 301
+[   63.765497] LSM: Security Framework initializing
+[   63.768036] Mount-cache hash table entries: 32768 (order: 6, 262144 bytes, linear)
+[   63.768156] Mountpoint-cache hash table entries: 32768 (order: 6, 262144 bytes, linear)
+[   63.805503] rcu: Hierarchical SRCU implementation.
+[   63.830828] Platform MSI: msi-controller@fe640000 domain created
+[   63.831122] Platform MSI: msi-controller@fe660000 domain created
+[   63.834808] PCI/MSI: /interrupt-controller@fe600000/msi-controller@fe640000 domain created
+[   63.835120] PCI/MSI: /interrupt-controller@fe600000/msi-controller@fe660000 domain created
+[   63.836907] EFI services will not be available.
+[   63.843705] smp: Bringing up secondary CPUs ...
+[   63.850199] Detected VIPT I-cache on CPU1
+[   63.850376] GICv3: CPU1: found redistributor 100 region 0:0x00000000fe6a0000
+[   63.850479] GICv3: CPU1: using allocated LPI pending table @0x0000000100a20000
+[   63.850612] CPU1: Booted secondary processor 0x0000000100 [0x412fd050]
+[   63.857478] Detected VIPT I-cache on CPU2
+[   63.857643] GICv3: CPU2: found redistributor 200 region 0:0x00000000fe6c0000
+[   63.857741] GICv3: CPU2: using allocated LPI pending table @0x0000000100a30000
+[   63.857854] CPU2: Booted secondary processor 0x0000000200 [0x412fd050]
+[   63.864509] Detected VIPT I-cache on CPU3
+[   63.864673] GICv3: CPU3: found redistributor 300 region 0:0x00000000fe6e0000
+[   63.864771] GICv3: CPU3: using allocated LPI pending table @0x0000000100a40000
+[   63.864883] CPU3: Booted secondary processor 0x0000000300 [0x412fd050]
+[   63.871388] CPU features: detected: Spectre-v4
+[   63.871400] CPU features: detected: Spectre-BHB
+[   63.871409] Detected PIPT I-cache on CPU4
+[   63.871468] GICv3: CPU4: found redistributor 400 region 0:0x00000000fe700000
+[   63.871507] GICv3: CPU4: using allocated LPI pending table @0x0000000100a50000
+[   63.871559] CPU4: Booted secondary processor 0x0000000400 [0x414fd0b0]
+[   63.878103] Detected PIPT I-cache on CPU5
+[   63.878166] GICv3: CPU5: found redistributor 500 region 0:0x00000000fe720000
+[   63.878205] GICv3: CPU5: using allocated LPI pending table @0x0000000100a60000
+[   63.878260] CPU5: Booted secondary processor 0x0000000500 [0x414fd0b0]
+[   63.884699] Detected PIPT I-cache on CPU6
+[   63.884760] GICv3: CPU6: found redistributor 600 region 0:0x00000000fe740000
+[   63.884799] GICv3: CPU6: using allocated LPI pending table @0x0000000100a70000
+[   63.884853] CPU6: Booted secondary processor 0x0000000600 [0x414fd0b0]
+[   63.891376] Detected PIPT I-cache on CPU7
+[   63.891437] GICv3: CPU7: found redistributor 700 region 0:0x00000000fe760000
+[   63.891476] GICv3: CPU7: using allocated LPI pending table @0x0000000100a80000
+[   63.891530] CPU7: Booted secondary processor 0x0000000700 [0x414fd0b0]
+[   63.891801] smp: Brought up 1 node, 8 CPUs
+[   63.891928] SMP: Total of 8 processors activated.
+[   63.891958] CPU features: detected: Privileged Access Never
+[   63.891985] CPU features: detected: User Access Override
+[   63.892014] CPU features: detected: 32-bit EL0 Support
+[   63.892042] CPU features: detected: Common not Private translations
+[   63.892071] CPU features: detected: RAS Extension Support
+[   63.892103] CPU features: detected: Data cache clean to the PoU not required for I/D coherence
+[   63.892131] CPU features: detected: CRC32 instructions
+[   63.892161] CPU features: detected: Speculative Store Bypassing Safe (SSBS)
+[   63.892203] CPU features: detected: RCpc load-acquire (LDAPR)
+[   63.892497] CPU: All CPU(s) started at EL2
+[   63.920332] devtmpfs: initialized
+[   64.559849] Registered cp15_barrier emulation handler
+[   64.559892] Registered setend emulation handler
+[   64.559945] KASLR disabled due to lack of seed
+[   64.563601] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 6370867519511994 ns
+[   64.563638] futex hash table entries: 2048 (order: 5, 131072 bytes, linear)
+[   64.580103] pinctrl core: initialized pinctrl subsystem
+[   64.582910] regulator-dummy: no parameters, enabled
+[   64.585831] DMI not present or invalid.
+[   64.589058] NET: Registered protocol family 16
+[   64.598536] DMA: preallocated 2048 KiB GFP_KERNEL pool for atomic allocations
+[   64.599619] DMA: preallocated 2048 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations
+[   64.600040] audit: initializing netlink subsys (disabled)
+[   64.600711] audit: type=2000 audit(0.836:1): state=initialized audit_enabled=0 res=1
+[   64.606771] Registered FIQ tty driver
+[   64.610650] thermal_sys: Registered thermal governor 'fair_share'
+[   64.610661] thermal_sys: Registered thermal governor 'step_wise'
+[   64.610672] thermal_sys: Registered thermal governor 'user_space'
+[   64.610682] thermal_sys: Registered thermal governor 'power_allocator'
+[   64.613602] thermal thermal_zone1: power_allocator: sustainable_power will be estimated
+[   64.614550] thermal thermal_zone2: power_allocator: sustainable_power will be estimated
+[   64.615518] thermal thermal_zone3: power_allocator: sustainable_power will be estimated
+[   64.616474] thermal thermal_zone4: power_allocator: sustainable_power will be estimated
+[   64.617451] thermal thermal_zone5: power_allocator: sustainable_power will be estimated
+[   64.618391] thermal thermal_zone6: power_allocator: sustainable_power will be estimated
+[   64.618453] cpuidle: using governor menu
+[   64.622202] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[   64.622677] ASID allocator initialised with 65536 entries
+[   64.634208] ramoops: dmesg-0	0x20000@0x0000000000110000
+[   64.634688] ramoops: console	0x80000@0x0000000000130000
+[   64.635024] ramoops: pmsg	0x50000@0x00000000001b0000
+[   64.635302] printk: console [ramoops-1] enabled
+[   64.635328] pstore: Registered ramoops as persistent store backend
+[   64.635340] ramoops: using 0xf0000@0x110000, ecc: 0
+[   65.270550] rockchip-gpio fd8a0000.gpio: probed /pinctrl/gpio@fd8a0000
+[   65.283415] rockchip-gpio fec20000.gpio: probed /pinctrl/gpio@fec20000
+[   65.289963] rockchip-gpio fec30000.gpio: probed /pinctrl/gpio@fec30000
+[   65.296335] rockchip-gpio fec40000.gpio: probed /pinctrl/gpio@fec40000
+[   65.304478] rockchip-gpio fec50000.gpio: probed /pinctrl/gpio@fec50000
+[   65.304933] rockchip-pinctrl pinctrl: probed pinctrl
+[   65.556681] HugeTLB registered 1.00 GiB page size, pre-allocated 0 pages
+[   65.556699] HugeTLB registered 32.0 MiB page size, pre-allocated 0 pages
+[   65.556713] HugeTLB registered 2.00 MiB page size, pre-allocated 0 pages
+[   65.556727] HugeTLB registered 64.0 KiB page size, pre-allocated 0 pages
+[   65.646261] raid6: neonx8   gen()  2081 MB/s
+[   65.703282] raid6: neonx8   xor()  1594 MB/s
+[   65.760301] raid6: neonx4   gen()  1689 MB/s
+[   65.817326] raid6: neonx4   xor()  1285 MB/s
+[   65.874344] raid6: neonx2   gen()  1141 MB/s
+[   65.931373] raid6: neonx2   xor()   850 MB/s
+[   65.988399] raid6: neonx1   gen()   635 MB/s
+[   66.045417] raid6: neonx1   xor()   473 MB/s
+[   66.102475] raid6: int64x8  gen()   340 MB/s
+[   66.159481] raid6: int64x8  xor()   209 MB/s
+[   66.216539] raid6: int64x4  gen()   305 MB/s
+[   66.273545] raid6: int64x4  xor()   181 MB/s
+[   66.330534] raid6: int64x2  gen()   323 MB/s
+[   66.387580] raid6: int64x2  xor()   225 MB/s
+[   66.444584] raid6: int64x1  gen()   225 MB/s
+[   66.501615] raid6: int64x1  xor()   150 MB/s
+[   66.501626] raid6: using algorithm neonx8 gen() 2081 MB/s
+[   66.501636] raid6: .... xor() 1594 MB/s, rmw enabled
+[   66.501645] raid6: using neon recovery algorithm
+[   66.507300] fiq_debugger fiq_debugger.0: IRQ fiq not found
+[   66.507351] fiq_debugger fiq_debugger.0: IRQ wakeup not found
+[   66.507366] fiq_debugger_probe: could not install nmi irq handler
+[   66.508416] printk: console [ttyFIQ0] enabled
+[   66.510494] Registered fiq debugger ttyFIQ0
+[   66.512779] vcc12v_dcin: 12000 mV, enabled
+[   66.514677] reg-fixed-voltage vcc12v-dcin: vcc12v_dcin supplying 12000000uV
+[   66.515670] reg-fixed-voltage vcc5v0-sys: Looking up vin-supply from device tree
+[   66.515691] vcc5v0_sys: supplied by vcc12v_dcin
+[   66.515750] vcc12v_dcin: could not add device link regulator.2: -ENOENT
+[   66.516132] vcc5v0_sys: 5000 mV, enabled
+[   66.517999] reg-fixed-voltage vcc5v0-sys: vcc5v0_sys supplying 5000000uV
+[   66.518982] reg-fixed-voltage vcc5v0-usbdcin: Looking up vin-supply from device tree
+[   66.519001] vcc5v0_usbdcin: supplied by vcc12v_dcin
+[   66.519057] vcc12v_dcin: could not add device link regulator.3: -ENOENT
+[   66.519403] vcc5v0_usbdcin: 5000 mV, enabled
+[   66.521231] reg-fixed-voltage vcc5v0-usbdcin: vcc5v0_usbdcin supplying 5000000uV
+[   66.522201] reg-fixed-voltage vcc5v0-usb: Looking up vin-supply from device tree
+[   66.522222] vcc5v0_usb: supplied by vcc5v0_usbdcin
+[   66.522278] vcc5v0_usbdcin: could not add device link regulator.4: -ENOENT
+[   66.522623] vcc5v0_usb: 5000 mV, enabled
+[   66.524481] reg-fixed-voltage vcc5v0-usb: vcc5v0_usb supplying 5000000uV
+[   66.525450] reg-fixed-voltage vcc-1v1-nldo-s3: Looking up vin-supply from device tree
+[   66.525470] vcc_1v1_nldo_s3: supplied by vcc5v0_sys
+[   66.525525] vcc5v0_sys: could not add device link regulator.5: -ENOENT
+[   66.525875] vcc_1v1_nldo_s3: 1100 mV, enabled
+[   66.527737] reg-fixed-voltage vcc-1v1-nldo-s3: vcc_1v1_nldo_s3 supplying 1100000uV
+[   66.528975] vcc_3v3_sd_s0: 3300 mV, disabled
+[   66.530847] reg-fixed-voltage vcc-3v3-sd-s0: vcc_3v3_sd_s0 supplying 3300000uV
+[   66.532476] vbus5v0_typec: 5000 mV, disabled
+[   66.533915] reg-fixed-voltage vbus5v0-typec: Looking up vin-supply from device tree
+[   66.533937] vbus5v0_typec: supplied by vcc5v0_usb
+[   66.534915] reg-fixed-voltage vbus5v0-typec: vbus5v0_typec supplying 5000000uV
+[   66.535815] vcc3v3_pcie30: 3300 mV, disabled
+[   66.537203] reg-fixed-voltage vcc3v3-pcie30: Looking up vin-supply from device tree
+[   66.537222] vcc3v3_pcie30: supplied by vcc5v0_sys
+[   66.538159] reg-fixed-voltage vcc3v3-pcie30: vcc3v3_pcie30 supplying 3300000uV
+[   66.539561] reg-fixed-voltage vcc5v0-host: Looking up vin-supply from device tree
+[   66.539583] vcc5v0_host: supplied by vcc5v0_usb
+[   66.539640] vcc5v0_usb: could not add device link regulator.9: -ENOENT
+[   66.539995] vcc5v0_host: 5000 mV, enabled
+[   66.541929] reg-fixed-voltage vcc5v0-host: vcc5v0_host supplying 5000000uV
+[   66.542827] vcc3v3_pcie2x1l0: 3300 mV, disabled
+[   66.544215] reg-fixed-voltage vcc3v3-pcie2x1l0: Looking up vin-supply from device tree
+[   66.544235] vcc3v3_pcie2x1l0: supplied by vcc12v_dcin
+[   66.545172] reg-fixed-voltage vcc3v3-pcie2x1l0: vcc3v3_pcie2x1l0 supplying 3300000uV
+[   66.546075] reg-fixed-voltage vcc3v3-pcie-eth: Looking up vin-supply from device tree
+[   66.546094] vcc3v3_pcie_eth: supplied by vcc12v_dcin
+[   66.546155] vcc12v_dcin: could not add device link regulator.11: -ENOENT
+[   66.603815] vcc3v3_pcie_eth: 3300 mV, enabled
+[   66.605687] reg-fixed-voltage vcc3v3-pcie-eth: vcc3v3_pcie_eth supplying 3300000uV
+[   66.606617] vcc_mipicsi0: no parameters, enabled
+[   66.608511] reg-fixed-voltage vcc-mipicsi0-regulator: vcc_mipicsi0 supplying 0uV
+[   66.609448] vcc_mipicsi1: no parameters, enabled
+[   66.611263] reg-fixed-voltage vcc-mipicsi1-regulator: vcc_mipicsi1 supplying 0uV
+[   66.612191] vcc_mipicsi1: no parameters, enabled
+[   66.613200] debugfs: Directory 'vcc_mipicsi1' with parent 'regulator' already present!
+[   66.613282] debugfs: Directory 'vcc_mipicsi1' with parent 'vcc_mipicsi1' already present!
+[   66.613356] reg-fixed-voltage vcc-mipidcphy0-regulator: vcc_mipicsi1 supplying 0uV
+[   66.614558] wifi_disable: no parameters, enabled
+[   66.616398] reg-fixed-voltage wifi-diable-gpio-regulator: wifi_disable supplying 0uV
+[   66.619308] iommu: Default domain type: Translated 
+[   66.636558] rockchip-pm-domain fd8d8000.power-management:power-controller: Looking up vdpu-supply from device tree
+[   66.636662] rockchip-pm-domain fd8d8000.power-management:power-controller: Looking up vdpu-supply property in node /power-management@fd8d8000/power-controller failed
+[   66.639475] rockchip-pm-domain fd8d8000.power-management:power-controller: Looking up rga30-supply from device tree
+[   66.639573] rockchip-pm-domain fd8d8000.power-management:power-controller: Looking up rga30-supply property in node /power-management@fd8d8000/power-controller failed
+[   66.642235] rockchip-pm-domain fd8d8000.power-management:power-controller: Looking up rga31-supply from device tree
+[   66.642333] rockchip-pm-domain fd8d8000.power-management:power-controller: Looking up rga31-supply property in node /power-management@fd8d8000/power-controller failed
+[   66.664281] rockchip-pm-domain fd8d8000.power-management:power-controller: Looking up venc0-supply from device tree
+[   66.664381] rockchip-pm-domain fd8d8000.power-management:power-controller: Looking up venc0-supply property in node /power-management@fd8d8000/power-controller failed
+[   66.666754] rockchip-pm-domain fd8d8000.power-management:power-controller: Looking up vcodec-supply from device tree
+[   66.666852] rockchip-pm-domain fd8d8000.power-management:power-controller: Looking up vcodec-supply property in node /power-management@fd8d8000/power-controller failed
+[   66.667699] rockchip-pm-domain fd8d8000.power-management:power-controller: Looking up venc1-supply from device tree
+[   66.667795] rockchip-pm-domain fd8d8000.power-management:power-controller: Looking up venc1-supply property in node /power-management@fd8d8000/power-controller failed
+[   66.671292] rockchip-pm-domain fd8d8000.power-management:power-controller: Looking up rkvdec0-supply from device tree
+[   66.671390] rockchip-pm-domain fd8d8000.power-management:power-controller: Looking up rkvdec0-supply property in node /power-management@fd8d8000/power-controller failed
+[   66.674371] rockchip-pm-domain fd8d8000.power-management:power-controller: Looking up rkvdec1-supply from device tree
+[   66.674468] rockchip-pm-domain fd8d8000.power-management:power-controller: Looking up rkvdec1-supply property in node /power-management@fd8d8000/power-controller failed
+[   66.677342] rockchip-pm-domain fd8d8000.power-management:power-controller: Looking up vi-supply from device tree
+[   66.677454] rockchip-pm-domain fd8d8000.power-management:power-controller: Looking up vi-supply property in node /power-management@fd8d8000/power-controller failed
+[   66.691171] SCSI subsystem initialized
+[   66.691585] libata version 3.00 loaded.
+[   66.693258] usbcore: registered new interface driver usbfs
+[   66.693657] usbcore: registered new interface driver hub
+[   66.694017] usbcore: registered new device driver usb
+[   66.695157] mc: Linux media interface: v0.10
+[   66.695456] videodev: Linux video capture interface: v2.00
+[   66.696377] pps_core: LinuxPPS API ver. 1 registered
+[   66.696389] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[   66.696544] PTP clock support registered
+[   66.701595] arm-scmi firmware:scmi: SCMI Notifications - Core Enabled.
+[   66.701726] arm-scmi firmware:scmi: SCMI Protocol v2.0 'rockchip:' Firmware version 0x0
+[   66.715180] Advanced Linux Sound Architecture Driver Initialized.
+[   66.720628] NetLabel: Initializing
+[   66.720640] NetLabel:  domain hash size = 128
+[   66.720648] NetLabel:  protocols = UNLABELED CIPSOv4 CALIPSO
+[   66.721294] NetLabel:  unlabeled traffic allowed by default
+[   66.725697] rockchip-cpuinfo cpuinfo: SoC		: 35881000
+[   66.725716] rockchip-cpuinfo cpuinfo: Serial		: 7004a801d4f3c305
+[   66.729196] clocksource: Switched to clocksource arch_sys_counter
+[   70.325460] VFS: Disk quotas dquot_6.6.0
+[   70.326413] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[   70.399474] NET: Registered protocol family 2
+[   70.400199] IP idents hash table entries: 262144 (order: 9, 2097152 bytes, linear)
+[   70.424458] tcp_listen_portaddr_hash hash table entries: 8192 (order: 6, 327680 bytes, linear)
+[   70.425462] TCP established hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+[   70.432353] TCP bind hash table entries: 65536 (order: 9, 2097152 bytes, linear)
+[   70.437369] TCP: Hash tables configured (established 131072 bind 65536)
+[   70.438865] MPTCP token hash table entries: 16384 (order: 7, 786432 bytes, linear)
+[   70.440549] UDP hash table entries: 8192 (order: 7, 786432 bytes, linear)
+[   70.442209] UDP-Lite hash table entries: 8192 (order: 7, 786432 bytes, linear)
+[   70.445443] NET: Registered protocol family 1
+[   70.448922] RPC: Registered named UNIX socket transport module.
+[   70.448934] RPC: Registered udp transport module.
+[   70.448943] RPC: Registered tcp transport module.
+[   70.448953] RPC: Registered tcp NFSv4.1 backchannel transport module.
+[   70.454123] PCI: CLS 0 bytes, default 64
+[   70.457019] Trying to unpack rootfs image as initramfs...
+[   74.302042] Freeing initrd memory: 23924K
+[   74.306306] rockchip-thermal fec00000.tsadc: Missing rockchip,grf property
+[   74.317669] rockchip-thermal fec00000.tsadc: tsadc is probed successfully!
+[   74.327901] hw perfevents: enabled with armv8_pmuv3 PMU driver, 7 counters available
+[   74.333994] kvm [1]: IPA Size Limit: 40 bits
+[   74.334028] kvm [1]: GICv3: no GICV resource entry
+[   74.334038] kvm [1]: disabling GICv2 emulation
+[   74.334048] kvm [1]: GIC system register CPU interface enabled
+[   74.334593] kvm [1]: vgic interrupt IRQ9
+[   74.335319] kvm [1]: VHE mode initialized successfully
+[   74.368718] Initialise system trusted keyrings
+[   74.369307] workingset: timestamp_bits=46 max_order=22 bucket_order=0
+[   74.485949] NFS: Registering the id_resolver key type
+[   74.486036] Key type id_resolver registered
+[   74.486047] Key type id_legacy registered
+[   74.487160] nfs4filelayout_init: NFSv4 File Layout Driver Registering...
+[   74.487173] nfs4flexfilelayout_init: NFSv4 Flexfile Layout Driver Registering...
+[   74.487183] Installing knfsd (copyright (C) 1996 okir@monad.swb.de).
+[   74.497013] ntfs: driver 2.1.32 [Flags: R/W].
+[   74.548386] NET: Registered protocol family 38
+[   74.548433] xor: measuring software checksum speed
+[   74.568052]    8regs           :   502 MB/sec
+[   74.587767]    32regs          :   498 MB/sec
+[   74.590674]    arm64_neon      :  3411 MB/sec
+[   74.590685] xor: using function: arm64_neon (3411 MB/sec)
+[   74.590702] Key type asymmetric registered
+[   74.590712] Asymmetric key parser 'x509' registered
+[   74.590941] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 242)
+[   74.591707] io scheduler mq-deadline registered
+[   74.591828] io scheduler kyber registered
+[   74.602228] rockchip-csi2-dphy-hw fedc8000.csi2-dphy1-hw: csi2 dphy hw probe successfully!
+[   74.614830] phy phy-fd5d0000.syscon:usb2-phy@0.0: Looking up phy-supply from device tree
+[   74.614870] phy phy-fd5d0000.syscon:usb2-phy@0.0: Looking up phy-supply property in node /syscon@fd5d0000/usb2-phy@0/otg-port failed
+[   74.615819] phy phy-fd5d0000.syscon:usb2-phy@0.0: Looking up vbus-supply from device tree
+[   74.615876] phy phy-fd5d0000.syscon:usb2-phy@0.0: Looking up vbus-supply property in node /syscon@fd5d0000/usb2-phy@0/otg-port failed
+[   74.623676] phy phy-fd5d8000.syscon:usb2-phy@8000.1: Looking up phy-supply from device tree
+[   74.623764] vcc5v0_host: could not add device link phy-fd5d8000.syscon:usb2-phy@8000.1: -ENOENT
+[   74.633806] phy phy-fd5dc000.syscon:usb2-phy@c000.2: Looking up phy-supply from device tree
+[   74.633883] vcc5v0_host: could not add device link phy-fd5dc000.syscon:usb2-phy@c000.2: -ENOENT
+[   74.644959] phy phy-fd5d4000.syscon:usb2-phy@4000.3: Looking up phy-supply from device tree
+[   74.645035] vcc5v0_host: could not add device link phy-fd5d4000.syscon:usb2-phy@4000.3: -ENOENT
+[   74.647589] phy phy-fd5d4000.syscon:usb2-phy@4000.3: Looking up vbus-supply from device tree
+[   74.647628] phy phy-fd5d4000.syscon:usb2-phy@4000.3: Looking up vbus-supply property in node /syscon@fd5d4000/usb2-phy@4000/otg-port failed
+[   74.661232] phy phy-fee00000.phy.4: Looking up phy-supply from device tree
+[   74.661262] phy phy-fee00000.phy.4: Looking up phy-supply property in node /phy@fee00000 failed
+[   74.663863] phy phy-fee20000.phy.5: Looking up phy-supply from device tree
+[   74.663892] phy phy-fee20000.phy.5: Looking up phy-supply property in node /phy@fee20000 failed
+[   74.666846] phy phy-fee10000.phy.6: Looking up phy-supply from device tree
+[   74.666875] phy phy-fee10000.phy.6: Looking up phy-supply property in node /phy@fee10000 failed
+[   74.672697] phy phy-feda0000.phy.7: Looking up phy-supply from device tree
+[   74.672726] phy phy-feda0000.phy.7: Looking up phy-supply property in node /phy@feda0000 failed
+[   74.675761] phy phy-fedb0000.phy.8: Looking up phy-supply from device tree
+[   74.675789] phy phy-fedb0000.phy.8: Looking up phy-supply property in node /phy@fedb0000 failed
+[   74.680948] phy phy-fed60000.hdmiphy.9: Looking up phy-supply from device tree
+[   74.680980] phy phy-fed60000.hdmiphy.9: Looking up phy-supply property in node /hdmiphy@fed60000 failed
+[   74.685494] rockchip-hdptx-phy-hdmi fed60000.hdmiphy: hdptx phy init success
+[   74.688183] phy phy-fed70000.hdmiphy.10: Looking up phy-supply from device tree
+[   74.688215] phy phy-fed70000.hdmiphy.10: Looking up phy-supply property in node /hdmiphy@fed70000 failed
+[   74.693893] rockchip-hdptx-phy-hdmi fed70000.hdmiphy: hdptx phy init success
+[   74.696912] phy phy-fee80000.phy.11: Looking up phy-supply from device tree
+[   74.696941] phy phy-fee80000.phy.11: Looking up phy-supply property in node /phy@fee80000 failed
+[   74.708683] phy phy-fed80000.phy.12: Looking up phy-supply from device tree
+[   74.708716] phy phy-fed80000.phy.12: Looking up phy-supply property in node /phy@fed80000/dp-port failed
+[   74.709756] phy phy-fed80000.phy.13: Looking up phy-supply from device tree
+[   74.709787] phy phy-fed80000.phy.13: Looking up phy-supply property in node /phy@fed80000/u3-port failed
+[   74.714138] phy phy-fed90000.phy.14: Looking up phy-supply from device tree
+[   74.714171] phy phy-fed90000.phy.14: Looking up phy-supply property in node /phy@fed90000/dp-port failed
+[   74.715007] phy phy-fed90000.phy.15: Looking up phy-supply from device tree
+[   74.715038] phy phy-fed90000.phy.15: Looking up phy-supply property in node /phy@fed90000/u3-port failed
+[   74.733041] rk-pcie fe180000.pcie: invalid prsnt-gpios property in node
+[   74.733130] rk-pcie fe180000.pcie: Looking up vpcie3v3-supply from device tree
+[   74.733213] rk-pcie fe180000.pcie: Looking up vpcie3v3-supply property in node /pcie@fe180000 failed
+[   74.733331] rk-pcie fe180000.pcie: no vpcie3v3 regulator found
+[   74.734051] rk-pcie fe190000.pcie: invalid prsnt-gpios property in node
+[   74.734139] rk-pcie fe190000.pcie: Looking up vpcie3v3-supply from device tree
+[   74.734220] rk-pcie fe190000.pcie: Looking up vpcie3v3-supply property in node /pcie@fe190000 failed
+[   74.734333] rk-pcie fe190000.pcie: no vpcie3v3 regulator found
+[   74.734464] rk-pcie fe150000.pcie: invalid prsnt-gpios property in node
+[   74.734496] rk-pcie fe150000.pcie: Looking up vpcie3v3-supply from device tree
+[   74.737609] rk-pcie fe170000.pcie: invalid prsnt-gpios property in node
+[   74.737640] rk-pcie fe170000.pcie: Looking up vpcie3v3-supply from device tree
+[   74.738845] rk-pcie fe180000.pcie: IRQ msi not found
+[   74.738885] rk-pcie fe180000.pcie: use outband MSI support
+[   74.738925] rk-pcie fe180000.pcie: Missing *config* reg space
+[   74.739125] rk-pcie fe180000.pcie: host bridge /pcie@fe180000 ranges:
+[   74.739359] rk-pcie fe180000.pcie:      err 0x00f3000000..0x00f30fffff -> 0x00f3000000
+[   74.739503] pwm-backlight backlight: Looking up power-supply from device tree
+[   74.739534] pwm-backlight backlight: Looking up power-supply property in node /backlight failed
+[   74.739566] rk-pcie fe180000.pcie:       IO 0x00f3100000..0x00f31fffff -> 0x00f3100000
+[   74.739795] rk-pcie fe180000.pcie:      MEM 0x00f3200000..0x00f3ffffff -> 0x00f3200000
+[   74.739955] rk-pcie fe180000.pcie:      MEM 0x09c0000000..0x09ffffffff -> 0x09c0000000
+[   74.740349] rk-pcie fe180000.pcie: Missing *config* reg space
+[   74.740477] rk-pcie fe190000.pcie: IRQ msi not found
+[   74.740516] rk-pcie fe190000.pcie: use outband MSI support
+[   74.740555] rk-pcie fe190000.pcie: Missing *config* reg space
+[   74.740734] rk-pcie fe190000.pcie: host bridge /pcie@fe190000 ranges:
+[   74.740905] rk-pcie fe190000.pcie:      err 0x00f4000000..0x00f40fffff -> 0x00f4000000
+[   74.741051] rk-pcie fe180000.pcie: invalid resource
+[   74.741092] rk-pcie fe190000.pcie:       IO 0x00f4100000..0x00f41fffff -> 0x00f4100000
+[   74.741326] rk-pcie fe190000.pcie:      MEM 0x00f4200000..0x00f4ffffff -> 0x00f4200000
+[   74.741486] rk-pcie fe190000.pcie:      MEM 0x0a00000000..0x0a3fffffff -> 0x0a00000000
+[   74.741880] rk-pcie fe190000.pcie: Missing *config* reg space
+[   74.742489] rk-pcie fe190000.pcie: invalid resource
+[   74.742734] pwm-backlight backlight: supply power not found, using dummy regulator
+[   74.755596] rk-pcie fe150000.pcie: IRQ msi not found
+[   74.755611] rk-pcie fe150000.pcie: use outband MSI support
+[   74.755626] rk-pcie fe150000.pcie: Missing *config* reg space
+[   74.755694] rk-pcie fe150000.pcie: host bridge /pcie@fe150000 ranges:
+[   74.755761] rk-pcie fe150000.pcie:      err 0x00f0000000..0x00f00fffff -> 0x00f0000000
+[   74.755828] rk-pcie fe150000.pcie:       IO 0x00f0100000..0x00f01fffff -> 0x00f0100000
+[   74.755942] rk-pcie fe150000.pcie:      MEM 0x00f0200000..0x00f0ffffff -> 0x00f0200000
+[   74.756001] rk-pcie fe150000.pcie:      MEM 0x0900000000..0x093fffffff -> 0x0900000000
+[   74.756144] rk-pcie fe150000.pcie: Missing *config* reg space
+[   74.756397] rk-pcie fe150000.pcie: invalid resource
+[   74.757065] iep: Module initialized.
+[   74.757490] mpp_service mpp-srv: 57be1fd9c author: yml 2024-07-01 RK3588: NPU: Update to 0.9.6 version
+[   74.757504] mpp_service mpp-srv: probe start
+[   74.777167] mpp_vdpu2 fdb50400.vdpu: Adding to iommu group 1
+[   74.782101] mpp_vdpu2 fdb50400.vdpu: probe device
+[   74.784308] mpp_vdpu2 fdb50400.vdpu: reset_group->rw_sem_on=0
+[   74.784397] mpp_vdpu2 fdb50400.vdpu: reset_group->rw_sem_on=0
+[   74.785986] mpp_vdpu2 fdb50400.vdpu: probing finish
+[   74.787797] mpp_vepu2 jpege-ccu: probing start
+[   74.787832] mpp_vepu2 jpege-ccu: probing finish
+[   74.788949] mpp_vepu2 fdb50000.vepu: Adding to iommu group 1
+[   74.789743] mpp_vepu2 fdb50000.vepu: probing start
+[   74.791828] mpp_vepu2 fdb50000.vepu: reset_group->rw_sem_on=0
+[   74.791850] mpp_vepu2 fdb50000.vepu: reset_group->rw_sem_on=0
+[   74.793574] mpp_vepu2 fdb50000.vepu: probing finish
+[   74.794621] mpp_vepu2 fdba0000.jpege-core: Adding to iommu group 5
+[   74.799482] mpp_vepu2 fdba0000.jpege-core: probing start
+[   74.801602] rk-pcie fe170000.pcie: IRQ msi not found
+[   74.801617] rk-pcie fe170000.pcie: use outband MSI support
+[   74.801632] rk-pcie fe170000.pcie: Missing *config* reg space
+[   74.801697] rk-pcie fe170000.pcie: host bridge /pcie@fe170000 ranges:
+[   74.801790] rk-pcie fe170000.pcie:      err 0x00f2000000..0x00f20fffff -> 0x00f2000000
+[   74.801810] mpp_vepu2 fdba0000.jpege-core: attach ccu success
+[   74.801857] rk-pcie fe170000.pcie:       IO 0x00f2100000..0x00f21fffff -> 0x00f2100000
+[   74.801941] rk-pcie fe170000.pcie:      MEM 0x00f2200000..0x00f2ffffff -> 0x00f2200000
+[   74.801998] rk-pcie fe170000.pcie:      MEM 0x0980000000..0x09bfffffff -> 0x0980000000
+[   74.802140] rk-pcie fe170000.pcie: Missing *config* reg space
+[   74.802416] rk-pcie fe170000.pcie: invalid resource
+[   74.803065] mpp_vepu2 fdba0000.jpege-core: probing finish
+[   74.804063] mpp_vepu2 fdba4000.jpege-core: Adding to iommu group 6
+[   74.808685] mpp_vepu2 fdba4000.jpege-core: probing start
+[   74.811235] mpp_vepu2 fdba4000.jpege-core: attach ccu success
+[   74.812381] mpp_vepu2 fdba4000.jpege-core: probing finish
+[   74.813419] mpp_vepu2 fdba8000.jpege-core: Adding to iommu group 7
+[   74.818075] mpp_vepu2 fdba8000.jpege-core: probing start
+[   74.820368] mpp_vepu2 fdba8000.jpege-core: attach ccu success
+[   74.821544] mpp_vepu2 fdba8000.jpege-core: probing finish
+[   74.822559] mpp_vepu2 fdbac000.jpege-core: Adding to iommu group 8
+[   74.827169] mpp_vepu2 fdbac000.jpege-core: probing start
+[   74.829522] mpp_vepu2 fdbac000.jpege-core: attach ccu success
+[   74.830631] mpp_vepu2 fdbac000.jpege-core: probing finish
+[   74.833122] mpp-iep2 fdbb0000.iep: Adding to iommu group 9
+[   74.837820] mpp-iep2 fdbb0000.iep: probe device
+[   74.840720] mpp-iep2 fdbb0000.iep: allocate roi buffer failed
+[   74.841517] mpp-iep2 fdbb0000.iep: probing finish
+[   74.843537] mpp_jpgdec fdb90000.jpegd: Adding to iommu group 4
+[   74.848415] mpp_jpgdec fdb90000.jpegd: probe device
+[   74.851990] mpp_jpgdec fdb90000.jpegd: probing finish
+[   74.854697] mpp_rkvdec2 fdc30000.rkvdec-ccu: rkvdec-ccu, probing start
+[   74.856665] mpp_rkvdec2 fdc30000.rkvdec-ccu: ccu-mode: 1
+[   74.856681] mpp_rkvdec2 fdc30000.rkvdec-ccu: probing finish
+[   74.857622] mpp_rkvdec2 fdc38100.rkvdec-core: Adding to iommu group 12
+[   74.863091] mpp_rkvdec2 fdc38100.rkvdec-core: rkvdec-core, probing start
+[   74.865577] mpp_rkvdec2 fdc38100.rkvdec-core: shared_niu_a is not found!
+[   74.865590] rkvdec2_init:1022: No niu aclk reset resource define
+[   74.865611] mpp_rkvdec2 fdc38100.rkvdec-core: shared_niu_h is not found!
+[   74.865621] rkvdec2_init:1025: No niu hclk reset resource define
+[   74.865902] mpp_rkvdec2 fdc38100.rkvdec-core: Looking up vdec-supply from device tree
+[   74.865932] mpp_rkvdec2 fdc38100.rkvdec-core: Looking up vdec-supply property in node /rkvdec-core@fdc38000 failed
+[   74.865998] mpp_rkvdec2 fdc38100.rkvdec-core: no regulator, devfreq is disabled
+[   74.866398] mpp_rkvdec2 fdc38100.rkvdec-core: core_mask=00010001
+[   74.866414] mpp_rkvdec2 fdc38100.rkvdec-core: attach ccu as core 0
+[   74.866913] mpp_rkvdec2 fdc38100.rkvdec-core: sram_start 0x00000000ff001000
+[   74.866930] mpp_rkvdec2 fdc38100.rkvdec-core: rcb_iova 0x00000000fff00000
+[   74.866945] mpp_rkvdec2 fdc38100.rkvdec-core: sram_size 491520
+[   74.866960] mpp_rkvdec2 fdc38100.rkvdec-core: rcb_size 1048576
+[   74.866979] mpp_rkvdec2 fdc38100.rkvdec-core: min_width 512
+[   74.867003] mpp_rkvdec2 fdc38100.rkvdec-core: rcb_info_count 20
+[   74.867018] mpp_rkvdec2 fdc38100.rkvdec-core: [136, 24576]
+[   74.867034] mpp_rkvdec2 fdc38100.rkvdec-core: [137, 49152]
+[   74.867049] mpp_rkvdec2 fdc38100.rkvdec-core: [141, 90112]
+[   74.867065] mpp_rkvdec2 fdc38100.rkvdec-core: [140, 49152]
+[   74.867080] mpp_rkvdec2 fdc38100.rkvdec-core: [139, 180224]
+[   74.867095] mpp_rkvdec2 fdc38100.rkvdec-core: [133, 49152]
+[   74.867111] mpp_rkvdec2 fdc38100.rkvdec-core: [134, 8192]
+[   74.867126] mpp_rkvdec2 fdc38100.rkvdec-core: [135, 4352]
+[   74.867141] mpp_rkvdec2 fdc38100.rkvdec-core: [138, 13056]
+[   74.867156] mpp_rkvdec2 fdc38100.rkvdec-core: [142, 291584]
+[   74.868139] mpp_rkvdec2 fdc38100.rkvdec-core: probing finish
+[   74.869076] mpp_rkvdec2 fdc48100.rkvdec-core: Adding to iommu group 13
+[   74.874409] mpp_rkvdec2 fdc48100.rkvdec-core: rkvdec-core, probing start
+[   74.876915] mpp_rkvdec2 fdc48100.rkvdec-core: shared_niu_a is not found!
+[   74.876928] rkvdec2_init:1022: No niu aclk reset resource define
+[   74.876949] mpp_rkvdec2 fdc48100.rkvdec-core: shared_niu_h is not found!
+[   74.876960] rkvdec2_init:1025: No niu hclk reset resource define
+[   74.877211] mpp_rkvdec2 fdc48100.rkvdec-core: Looking up vdec-supply from device tree
+[   74.877241] mpp_rkvdec2 fdc48100.rkvdec-core: Looking up vdec-supply property in node /rkvdec-core@fdc48000 failed
+[   74.877304] mpp_rkvdec2 fdc48100.rkvdec-core: no regulator, devfreq is disabled
+[   74.877606] mpp_rkvdec2 fdc48100.rkvdec-core: core_mask=00020002
+[   74.877644] mpp_rkvdec2 fdc48100.rkvdec-core: attach ccu as core 1
+[   74.878238] mpp_rkvdec2 fdc48100.rkvdec-core: sram_start 0x00000000ff079000
+[   74.878255] mpp_rkvdec2 fdc48100.rkvdec-core: rcb_iova 0x00000000ffe00000
+[   74.878270] mpp_rkvdec2 fdc48100.rkvdec-core: sram_size 487424
+[   74.878285] mpp_rkvdec2 fdc48100.rkvdec-core: rcb_size 1048576
+[   74.878303] mpp_rkvdec2 fdc48100.rkvdec-core: min_width 512
+[   74.878327] mpp_rkvdec2 fdc48100.rkvdec-core: rcb_info_count 20
+[   74.878343] mpp_rkvdec2 fdc48100.rkvdec-core: [136, 24576]
+[   74.878358] mpp_rkvdec2 fdc48100.rkvdec-core: [137, 49152]
+[   74.878373] mpp_rkvdec2 fdc48100.rkvdec-core: [141, 90112]
+[   74.878389] mpp_rkvdec2 fdc48100.rkvdec-core: [140, 49152]
+[   74.878404] mpp_rkvdec2 fdc48100.rkvdec-core: [139, 180224]
+[   74.878420] mpp_rkvdec2 fdc48100.rkvdec-core: [133, 49152]
+[   74.878435] mpp_rkvdec2 fdc48100.rkvdec-core: [134, 8192]
+[   74.878450] mpp_rkvdec2 fdc48100.rkvdec-core: [135, 4352]
+[   74.878466] mpp_rkvdec2 fdc48100.rkvdec-core: [138, 13056]
+[   74.878481] mpp_rkvdec2 fdc48100.rkvdec-core: [142, 291584]
+[   74.879439] mpp_rkvdec2 fdc48100.rkvdec-core: probing finish
+[   74.881287] mpp_rkvenc2 rkvenc-ccu: probing start
+[   74.881324] mpp_rkvenc2 rkvenc-ccu: probing finish
+[   74.882572] mpp_rkvenc2 fdbd0000.rkvenc-core: Adding to iommu group 10
+[   74.887492] mpp_rkvenc2 fdbd0000.rkvenc-core: probing start
+[   74.890238] mpp_rkvenc2 fdbd0000.rkvenc-core: Looking up venc-supply from device tree
+[   74.890269] mpp_rkvenc2 fdbd0000.rkvenc-core: Looking up venc-supply property in node /rkvenc-core@fdbd0000 failed
+[   74.890310] mpp_rkvenc2 fdbd0000.rkvenc-core: dev_pm_opp_set_regulators: no regulator (venc) found: -19
+[   74.890487] rkvenc_init:1905: failed to add venc devfreq
+[   74.890605] mpp_rkvenc2 fdbd0000.rkvenc-core: attach ccu as core 0
+[   74.891828] mpp_rkvenc2 fdbd0000.rkvenc-core: probing finish
+[   74.892729] mpp_rkvenc2 fdbe0000.rkvenc-core: Adding to iommu group 11
+[   74.897587] mpp_rkvenc2 fdbe0000.rkvenc-core: probing start
+[   74.901389] mpp_rkvenc2 fdbe0000.rkvenc-core: Looking up venc-supply from device tree
+[   74.901420] mpp_rkvenc2 fdbe0000.rkvenc-core: Looking up venc-supply property in node /rkvenc-core@fdbe0000 failed
+[   74.901459] mpp_rkvenc2 fdbe0000.rkvenc-core: dev_pm_opp_set_regulators: no regulator (venc) found: -19
+[   74.901631] rkvenc_init:1905: failed to add venc devfreq
+[   74.901771] mpp_rkvenc2 fdbe0000.rkvenc-core: attach ccu as core 1
+[   74.902968] mpp_rkvenc2 fdbe0000.rkvenc-core: probing finish
+[   74.905765] rockchip-pm-domain fd8d8000.power-management:power-controller: Looking up av1-supply from device tree
+[   74.905885] rockchip-pm-domain fd8d8000.power-management:power-controller: Looking up av1-supply property in node /power-management@fd8d8000/power-controller failed
+[   74.909693] mpp_av1dec: Adding child /av1d@fdc70000
+[   74.910742] mpp_av1dec: register device av1d-master
+[   74.911122] mpp_av1dec av1d-master: av1_iommu_of_xlate,784
+[   74.911225] av1_iommu_probe_device,736, consumer : av1d-master, supplier : fdca0000.iommu
+[   74.912332] mpp_av1dec av1d-master: Adding to iommu group 17
+[   74.917287] mpp_av1dec av1d-master: probing start
+[   74.921044] mpp_av1dec av1d-master: probing finish
+[   74.921539] mpp_service mpp-srv: probe success
+[   74.947139] rk-pcie fe180000.pcie: PCIe Linking... LTSSM is 0x3
+[   74.950462] rk-pcie fe190000.pcie: PCIe Linking... LTSSM is 0x3
+[   74.963701] rk-pcie fe150000.pcie: PCIe Linking... LTSSM is 0x0
+[   74.989231] rk-pcie fe150000.pcie: PCIe Linking... LTSSM is 0x0
+[   75.007025] rk-pcie fe170000.pcie: PCIe Linking... LTSSM is 0x3
+[   75.015897] rk-pcie fe150000.pcie: PCIe Linking... LTSSM is 0x0
+[   75.018382] dma-pl330 fea10000.dma-controller: Loaded driver for PL330 DMAC-241330
+[   75.018408] dma-pl330 fea10000.dma-controller: 	DBUFF-128x8bytes Num_Chans-8 Num_Peri-32 Num_Events-16
+[   75.029334] rk-pcie fe180000.pcie: PCIe Link up, LTSSM is 0x130011
+[   75.032544] rk-pcie fe170000.pcie: PCIe Linking... LTSSM is 0x3
+[   75.032668] rk-pcie fe190000.pcie: PCIe Link up, LTSSM is 0x130011
+[   75.033655] rk-pcie fe180000.pcie: PCI host bridge to bus 0003:30
+[   75.033784] pci_bus 0003:30: root bus resource [bus 30-3f]
+[   75.033914] pci_bus 0003:30: root bus resource [??? 0xf3000000-0xf30fffff flags 0x0]
+[   75.034050] pci_bus 0003:30: root bus resource [io  0x0000-0xfffff] (bus address [0xf3100000-0xf31fffff])
+[   75.034169] pci_bus 0003:30: root bus resource [mem 0xf3200000-0xf3ffffff]
+[   75.034291] pci_bus 0003:30: root bus resource [mem 0x9c0000000-0x9ffffffff pref]
+[   75.034605] pci 0003:30:00.0: [1d87:3588] type 01 class 0x060400
+[   75.034731] pci 0003:30:00.0: reg 0x38: [mem 0x00000000-0x0000ffff pref]
+[   75.035113] pci 0003:30:00.0: supports D1 D2
+[   75.035169] pci 0003:30:00.0: PME# supported from D0 D1 D3hot
+[   75.036949] rk-pcie fe190000.pcie: PCI host bridge to bus 0004:40
+[   75.037073] pci_bus 0004:40: root bus resource [bus 40-4f]
+[   75.037198] pci_bus 0004:40: root bus resource [??? 0xf4000000-0xf40fffff flags 0x0]
+[   75.037350] pci_bus 0004:40: root bus resource [io  0x100000-0x1fffff] (bus address [0xf4100000-0xf41fffff])
+[   75.037469] pci_bus 0004:40: root bus resource [mem 0xf4200000-0xf4ffffff]
+[   75.037590] pci_bus 0004:40: root bus resource [mem 0xa00000000-0xa3fffffff pref]
+[   75.037906] pci 0004:40:00.0: [1d87:3588] type 01 class 0x060400
+[   75.038030] pci 0004:40:00.0: reg 0x38: [mem 0x00000000-0x0000ffff pref]
+[   75.038401] pci 0004:40:00.0: supports D1 D2
+[   75.038458] pci 0004:40:00.0: PME# supported from D0 D1 D3hot
+[   75.042563] rk-pcie fe150000.pcie: PCIe Linking... LTSSM is 0x1
+[   75.061287] dma-pl330 fea30000.dma-controller: Loaded driver for PL330 DMAC-241330
+[   75.061313] dma-pl330 fea30000.dma-controller: 	DBUFF-128x8bytes Num_Chans-8 Num_Peri-32 Num_Events-16
+[   75.062541] rk-pcie fe170000.pcie: PCIe Linking... LTSSM is 0x3
+[   75.069230] rk-pcie fe150000.pcie: PCIe Linking... LTSSM is 0x1
+[   75.154979] pci 0003:30:00.0: Primary bus is hard wired to 0
+[   75.155003] pci 0003:30:00.0: bridge configuration invalid ([bus 01-ff]), reconfiguring
+[   75.156183] pci 0004:40:00.0: Primary bus is hard wired to 0
+[   75.156205] pci 0004:40:00.0: bridge configuration invalid ([bus 01-ff]), reconfiguring
+[   75.156283] pci 0003:31:00.0: [10ec:8125] type 00 class 0x020000
+[   75.156365] pci 0003:31:00.0: reg 0x10: initial BAR value 0x00000000 invalid
+[   75.156387] pci 0003:31:00.0: reg 0x10: [io  size 0x0100]
+[   75.156479] pci 0003:31:00.0: reg 0x18: [mem 0x00000000-0x0000ffff 64bit]
+[   75.156546] pci 0003:31:00.0: reg 0x20: [mem 0x00000000-0x00003fff 64bit]
+[   75.157101] pci 0003:31:00.0: supports D1 D2
+[   75.157123] pci 0003:31:00.0: PME# supported from D0 D1 D2 D3hot D3cold
+[   75.157482] pci 0004:41:00.0: [10ec:8125] type 00 class 0x020000
+[   75.157562] pci 0004:41:00.0: reg 0x10: [io  0x0000-0x00ff]
+[   75.157654] pci 0004:41:00.0: reg 0x18: [mem 0x00000000-0x0000ffff 64bit]
+[   75.157721] pci 0004:41:00.0: reg 0x20: [mem 0x00000000-0x00003fff 64bit]
+[   75.158267] pci 0004:41:00.0: supports D1 D2
+[   75.158288] pci 0004:41:00.0: PME# supported from D0 D1 D2 D3hot D3cold
+[   75.178982] dma-pl330 fed10000.dma-controller: Loaded driver for PL330 DMAC-241330
+[   75.179007] dma-pl330 fed10000.dma-controller: 	DBUFF-128x8bytes Num_Chans-8 Num_Peri-32 Num_Events-16
+[   75.239135] pci_bus 0003:31: busn_res: [bus 31-3f] end is updated to 31
+[   75.239275] pci 0003:30:00.0: BAR 8: assigned [mem 0xf3200000-0xf32fffff]
+[   75.239306] pci 0003:30:00.0: BAR 6: assigned [mem 0xf3300000-0xf330ffff pref]
+[   75.239332] pci 0003:30:00.0: BAR 7: assigned [io  0x1000-0x1fff]
+[   75.239475] pci 0003:31:00.0: BAR 2: assigned [mem 0xf3200000-0xf320ffff 64bit]
+[   75.239541] pci 0003:31:00.0: BAR 4: assigned [mem 0xf3210000-0xf3213fff 64bit]
+[   75.239599] pci 0003:31:00.0: BAR 0: assigned [io  0x1000-0x10ff]
+[   75.239686] pci 0003:30:00.0: PCI bridge to [bus 31]
+[   75.239708] pci 0003:30:00.0:   bridge window [io  0x1000-0x1fff]
+[   75.239732] pci 0003:30:00.0:   bridge window [mem 0xf3200000-0xf32fffff]
+[   75.253186] pci_bus 0004:41: busn_res: [bus 41-4f] end is updated to 41
+[   75.253297] pci 0004:40:00.0: BAR 8: assigned [mem 0xf4200000-0xf42fffff]
+[   75.253327] pci 0004:40:00.0: BAR 6: assigned [mem 0xf4300000-0xf430ffff pref]
+[   75.253352] pci 0004:40:00.0: BAR 7: assigned [io  0x100000-0x100fff]
+[   75.253493] pci 0004:41:00.0: BAR 2: assigned [mem 0xf4200000-0xf420ffff 64bit]
+[   75.253558] pci 0004:41:00.0: BAR 4: assigned [mem 0xf4210000-0xf4213fff 64bit]
+[   75.253617] pci 0004:41:00.0: BAR 0: assigned [io  0x100000-0x1000ff]
+[   75.253696] pci 0004:40:00.0: PCI bridge to [bus 41]
+[   75.253718] pci 0004:40:00.0:   bridge window [io  0x100000-0x100fff]
+[   75.253742] pci 0004:40:00.0:   bridge window [mem 0xf4200000-0xf42fffff]
+[   75.256180] rockchip-pvtm fda40000.pvtm: pvtm@0 probed
+[   75.257357] rockchip-pvtm fda50000.pvtm: pvtm@1 probed
+[   75.258511] rockchip-pvtm fda60000.pvtm: pvtm@2 probed
+[   75.259692] rockchip-pvtm fdaf0000.pvtm: pvtm@3 probed
+[   75.260809] rockchip-pvtm fdb30000.pvtm: pvtm@4 probed
+[   75.266269] rockchip-system-monitor rockchip-system-monitor: system monitor probe
+[   75.275087] Serial: 8250/16550 driver, 10 ports, IRQ sharing disabled
+[   75.281263] febc0000.serial: ttyS9 at MMIO 0xfebc0000 (irq = 114, base_baud = 1500000) is a 16550A
+[   75.296650] random: crng init done
+[   75.307101] rockchip-vop2 fdd90000.vop: Adding to iommu group 16
+[   75.319530] pcieport 0003:30:00.0: PME: Signaling with IRQ 157
+[   75.334833] pcieport 0004:40:00.0: PME: Signaling with IRQ 166
+[   75.399494] rockchip-vop2 fdd90000.vop: [drm:vop2_bind] vp0 assign plane mask: 0x5, primary plane phy id: 0
+[   75.399524] rockchip-vop2 fdd90000.vop: [drm:vop2_bind] vp1 assign plane mask: 0xa, primary plane phy id: 1
+[   75.399551] rockchip-vop2 fdd90000.vop: [drm:vop2_bind] vp2 assign plane mask: 0x140, primary plane phy id: 6
+[   75.399577] rockchip-vop2 fdd90000.vop: [drm:vop2_bind] vp3 assign plane mask: 0x280, primary plane phy id: 7
+[   75.403056] rockchip-vop2 fdd90000.vop: [drm:vop2_bind] Esmart0-win0 as cursor plane for vp0
+[   75.406954] rockchip-vop2 fdd90000.vop: [drm:vop2_bind] Esmart1-win0 as cursor plane for vp1
+[   75.410867] rockchip-vop2 fdd90000.vop: [drm:vop2_bind] Esmart2-win0 as cursor plane for vp2
+[   75.414738] rockchip-vop2 fdd90000.vop: [drm:vop2_bind] Esmart3-win0 as cursor plane for vp3
+[   75.415745] [drm] failed to init overlay plane Cluster0-win1
+[   75.415758] [drm] failed to init overlay plane Cluster1-win1
+[   75.415771] [drm] failed to init overlay plane Cluster2-win1
+[   75.415782] [drm] failed to init overlay plane Cluster3-win1
+[   75.467911] rockchip-drm display-subsystem: bound fdd90000.vop (ops 0xffffffd009ed3640)
+[   75.477861] dwhdmi-rockchip fde80000.hdmi: registered ddc I2C bus driver
+[   75.490601] rockchip-drm display-subsystem: bound fde80000.hdmi (ops 0xffffffd009ee9660)
+[   75.499011] dwhdmi-rockchip fdea0000.hdmi: registered ddc I2C bus driver
+[   75.510736] rockchip-drm display-subsystem: bound fdea0000.hdmi (ops 0xffffffd009ee9660)
+[   75.511825] rockchip-drm display-subsystem: bound fde50000.dp (ops 0xffffffd009ef03a0)
+[   75.519116] rockchip-drm display-subsystem: failed to parse loader memory
+[   75.520162] rockchip-drm display-subsystem: [drm] Cannot find any crtc or sizes
+[   75.521879] rockchip-drm display-subsystem: [drm] Cannot find any crtc or sizes
+[   75.522367] rockchip-drm display-subsystem: [drm] Cannot find any crtc or sizes
+[   75.541731] [drm] Initialized rockchip 3.0.0 20140818 for display-subsystem on minor 0
+[   75.588951] dw-hdmi-qp-hdcp dw-hdmi-qp-hdcp.3.auto: dw_hdcp_qp_hdcp_probe success
+[   75.590879] dw-hdmi-qp-hdcp dw-hdmi-qp-hdcp.6.auto: dw_hdcp_qp_hdcp_probe success
+[   75.652890] brd: module loaded
+[   75.776105] loop: module loaded
+[   75.784540] zram: Added device: zram0
+[   75.789123] lkdtm: No crash points registered, enable through debugfs
+[   75.792098] system_heap: orders[0] = 6
+[   75.792113] system_heap: orders[1] = 4
+[   75.792124] system_heap: orders[2] = 0
+[   75.824046] rockchip-spi feb20000.spi: no high_speed pinctrl state
+[   75.856327] rk806 spi2.0: chip id: RK806,ver:0x2, 0x1
+[   75.857158] rk806 spi2.0: ON: 0x40 OFF:0x0
+[   75.877466] rk806-regulator rk806-regulator.11.auto: Looking up vcc1-supply from device tree
+[   75.877498] vdd_gpu_s0: supplied by vcc5v0_sys
+[   75.877600] vcc5v0_sys: could not add device link regulator.16: -ENOENT
+[   75.879330] vdd_gpu_s0: 550 <--> 950 mV at 750 mV, enabled
+[   75.885035] rk806-regulator rk806-regulator.11.auto: Looking up vcc2-supply from device tree
+[   75.885063] vdd_cpu_lit_s0: supplied by vcc5v0_sys
+[   75.885165] vcc5v0_sys: could not add device link regulator.17: -ENOENT
+[   75.886355] vdd_cpu_lit_s0: 550 <--> 950 mV at 750 mV, enabled
+[   75.892124] rk806-regulator rk806-regulator.11.auto: Looking up vcc3-supply from device tree
+[   75.892152] vdd_log_s0: supplied by vcc5v0_sys
+[   75.892252] vcc5v0_sys: could not add device link regulator.18: -ENOENT
+[   75.894001] vdd_log_s0: 675 <--> 750 mV at 750 mV, enabled
+[   75.900260] rk806-regulator rk806-regulator.11.auto: Looking up vcc4-supply from device tree
+[   75.900288] vdd_vdenc_s0: supplied by vcc5v0_sys
+[   75.900389] vcc5v0_sys: could not add device link regulator.19: -ENOENT
+[   75.901539] vdd_vdenc_s0: 550 <--> 950 mV at 750 mV, enabled
+[   75.907826] rk806-regulator rk806-regulator.11.auto: Looking up vcc5-supply from device tree
+[   75.907854] vdd_ddr_s0: supplied by vcc5v0_sys
+[   75.907954] vcc5v0_sys: could not add device link regulator.20: -ENOENT
+[   75.909101] vdd_ddr_s0: 675 <--> 900 mV at 850 mV, enabled
+[   75.914086] rk806-regulator rk806-regulator.11.auto: Looking up vcc6-supply from device tree
+[   75.914112] vdd2_ddr_s3: supplied by vcc5v0_sys
+[   75.914211] vcc5v0_sys: could not add device link regulator.21: -ENOENT
+[   75.915426] vdd2_ddr_s3: at 500 mV, enabled
+[   75.921050] rk806-regulator rk806-regulator.11.auto: Looking up vcc7-supply from device tree
+[   75.921078] vdd_2v0_pldo_s3: supplied by vcc5v0_sys
+[   75.921177] vcc5v0_sys: could not add device link regulator.22: -ENOENT
+[   75.922311] vdd_2v0_pldo_s3: 2000 mV, enabled
+[   75.927983] rk806-regulator rk806-regulator.11.auto: Looking up vcc8-supply from device tree
+[   75.928011] vcc_3v3_s3: supplied by vcc5v0_sys
+[   75.928116] vcc5v0_sys: could not add device link regulator.23: -ENOENT
+[   75.929281] vcc_3v3_s3: 3300 mV, enabled
+[   75.934487] rk806-regulator rk806-regulator.11.auto: Looking up vcc9-supply from device tree
+[   75.934515] vddq_ddr_s0: supplied by vcc5v0_sys
+[   75.934615] vcc5v0_sys: could not add device link regulator.24: -ENOENT
+[   75.935827] vddq_ddr_s0: at 500 mV, enabled
+[   75.941432] rk806-regulator rk806-regulator.11.auto: Looking up vcc10-supply from device tree
+[   75.941460] vcc_1v8_s3: supplied by vcc5v0_sys
+[   75.941566] vcc5v0_sys: could not add device link regulator.25: -ENOENT
+[   75.942819] vcc_1v8_s3: 1800 mV, enabled
+[   75.948273] rk806-regulator rk806-regulator.11.auto: Looking up vcc13-supply from device tree
+[   75.948614] vdd_0v75_s3: supplied by vcc_1v1_nldo_s3
+[   75.948717] vcc_1v1_nldo_s3: could not add device link regulator.26: -ENOENT
+[   75.949901] vdd_0v75_s3: 750 mV, enabled
+[   75.955566] rk806-regulator rk806-regulator.11.auto: Looking up vcc13-supply from device tree
+[   75.955599] vdd_ddr_pll_s0: supplied by vcc_1v1_nldo_s3
+[   75.955699] vcc_1v1_nldo_s3: could not add device link regulator.27: -ENOENT
+[   75.956858] vdd_ddr_pll_s0: 850 mV, enabled
+[   75.961731] avdd_0v75_s0: Bringing 750000uV into 837500-837500uV
+[   75.962025] avdd_0v75_s0: ramp_delay not set
+[   75.962228] rk806-regulator rk806-regulator.11.auto: Looking up vcc13-supply from device tree
+[   75.962258] avdd_0v75_s0: supplied by vcc_1v1_nldo_s3
+[   75.962359] vcc_1v1_nldo_s3: could not add device link regulator.28: -ENOENT
+[   75.963666] avdd_0v75_s0: 837 mV, enabled
+[   75.968928] rk806-regulator rk806-regulator.11.auto: Looking up vcc14-supply from device tree
+[   75.968960] vdd_0v85_s0: supplied by vcc_1v1_nldo_s3
+[   75.969060] vcc_1v1_nldo_s3: could not add device link regulator.29: -ENOENT
+[   75.970225] vdd_0v85_s0: 850 mV, enabled
+[   75.975687] rk806-regulator rk806-regulator.11.auto: Looking up vcc14-supply from device tree
+[   75.975719] vdd_0v75_s0: supplied by vcc_1v1_nldo_s3
+[   75.975819] vcc_1v1_nldo_s3: could not add device link regulator.30: -ENOENT
+[   75.976976] vdd_0v75_s0: 750 mV, enabled
+[   75.982215] rk806-regulator rk806-regulator.11.auto: Looking up vcc11-supply from device tree
+[   75.982393] avcc_1v8_s0: supplied by vdd_2v0_pldo_s3
+[   75.982495] vdd_2v0_pldo_s3: could not add device link regulator.31: -ENOENT
+[   75.984696] avcc_1v8_s0: 1800 mV, enabled
+[   75.989921] rk806-regulator rk806-regulator.11.auto: Looking up vcc11-supply from device tree
+[   75.989966] vcc_1v8_s0: supplied by vdd_2v0_pldo_s3
+[   75.990066] vdd_2v0_pldo_s3: could not add device link regulator.32: -ENOENT
+[   75.991357] vcc_1v8_s0: 1800 mV, enabled
+[   75.996636] rk806-regulator rk806-regulator.11.auto: Looking up vcc11-supply from device tree
+[   75.996682] avdd_1v2_s0: supplied by vdd_2v0_pldo_s3
+[   75.996782] vdd_2v0_pldo_s3: could not add device link regulator.33: -ENOENT
+[   75.998739] avdd_1v2_s0: 1200 mV, enabled
+[   76.003794] rk806-regulator rk806-regulator.11.auto: Looking up vcc12-supply from device tree
+[   76.003824] vcc_3v3_s0: supplied by vcc5v0_sys
+[   76.003923] vcc5v0_sys: could not add device link regulator.34: -ENOENT
+[   76.005050] vcc_3v3_s0: 3300 mV, enabled
+[   76.010152] rk806-regulator rk806-regulator.11.auto: Looking up vcc12-supply from device tree
+[   76.010180] vccio_sd_s0: supplied by vcc5v0_sys
+[   76.010280] vcc5v0_sys: could not add device link regulator.35: -ENOENT
+[   76.011451] vccio_sd_s0: 1800 <--> 3300 mV at 3300 mV, enabled
+[   76.016559] rk806-regulator rk806-regulator.11.auto: Looking up vcca-supply from device tree
+[   76.016588] pldo6_s3: supplied by vcc5v0_sys
+[   76.016694] vcc5v0_sys: could not add device link regulator.36: -ENOENT
+[   76.017818] pldo6_s3: 1800 mV, enabled
+[   76.025560] rk806 spi2.0: no sleep-setting state
+[   76.025578] rk806 spi2.0: no reset-setting pinctrl state
+[   76.025595] rk806 spi2.0: no dvs-setting pinctrl state
+[   76.033078] rockchip-spi feb20000.spi: register misc device rkspi-dev2
+[   76.033103] rockchip-spi feb20000.spi: probed, poll=0, rsd=0, cs-inactive=0, ready=0
+[   76.047646] spi-nor spi5.0: XM25QU128C (16384 Kbytes) read_data x4
+[   76.047867] 1 fixed-partitions partitions found on MTD device sfc_nor
+[   76.047881] Creating 1 MTD partitions on "sfc_nor":
+[   76.047968] 0x000000000000-0x000001000000 : "loader"
+[   76.109376] usbcore: registered new interface driver rndis_wlan
+[   76.109874] usbcore: registered new interface driver asix
+[   76.110210] usbcore: registered new interface driver cdc_ether
+[   76.110542] usbcore: registered new interface driver rndis_host
+[   76.111086] usbcore: registered new interface driver cdc_ncm
+[   76.170646] ehci_hcd: USB 2.0 'Enhanced' Host Controller (EHCI) Driver
+[   76.170732] ehci-pci: EHCI PCI platform driver
+[   76.171113] ehci-platform: EHCI generic platform driver
+[   76.175899] ehci-platform fc800000.usb: EHCI Host Controller
+[   76.176099] ehci-platform fc800000.usb: new USB bus registered, assigned bus number 1
+[   76.177431] ehci-platform fc800000.usb: irq 20, io mem 0xfc800000
+[   76.189229] ehci-platform fc800000.usb: USB 2.0 started, EHCI 1.00
+[   76.191994] usb usb1: New USB device found, idVendor=1d6b, idProduct=0002, bcdDevice= 5.10
+[   76.192016] usb usb1: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+[   76.192034] usb usb1: Product: EHCI Host Controller
+[   76.192052] usb usb1: Manufacturer: Linux 5.10.160-rockchip-rk3588 ehci_hcd
+[   76.192070] usb usb1: SerialNumber: fc800000.usb
+[   76.199229] hub 1-0:1.0: USB hub found
+[   76.199729] hub 1-0:1.0: 1 port detected
+[   76.211094] ehci-platform fc880000.usb: EHCI Host Controller
+[   76.211256] ehci-platform fc880000.usb: new USB bus registered, assigned bus number 2
+[   76.212550] ehci-platform fc880000.usb: irq 22, io mem 0xfc880000
+[   76.225887] ehci-platform fc880000.usb: USB 2.0 started, EHCI 1.00
+[   76.228580] usb usb2: New USB device found, idVendor=1d6b, idProduct=0002, bcdDevice= 5.10
+[   76.228602] usb usb2: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+[   76.228620] usb usb2: Product: EHCI Host Controller
+[   76.228639] usb usb2: Manufacturer: Linux 5.10.160-rockchip-rk3588 ehci_hcd
+[   76.228656] usb usb2: SerialNumber: fc880000.usb
+[   76.234885] hub 2-0:1.0: USB hub found
+[   76.235372] hub 2-0:1.0: 1 port detected
+[   76.244396] ohci_hcd: USB 1.1 'Open' Host Controller (OHCI) Driver
+[   76.244480] ohci-platform: OHCI generic platform driver
+[   76.247445] ohci-platform fc840000.usb: Generic Platform OHCI controller
+[   76.247604] ohci-platform fc840000.usb: new USB bus registered, assigned bus number 3
+[   76.248703] ohci-platform fc840000.usb: irq 21, io mem 0xfc840000
+[   76.308863] usb usb3: New USB device found, idVendor=1d6b, idProduct=0001, bcdDevice= 5.10
+[   76.308886] usb usb3: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+[   76.308904] usb usb3: Product: Generic Platform OHCI controller
+[   76.308923] usb usb3: Manufacturer: Linux 5.10.160-rockchip-rk3588 ohci_hcd
+[   76.308941] usb usb3: SerialNumber: fc840000.usb
+[   76.315247] hub 3-0:1.0: USB hub found
+[   76.315749] hub 3-0:1.0: 1 port detected
+[   76.323986] ohci-platform fc8c0000.usb: Generic Platform OHCI controller
+[   76.324142] ohci-platform fc8c0000.usb: new USB bus registered, assigned bus number 4
+[   76.325165] ohci-platform fc8c0000.usb: irq 23, io mem 0xfc8c0000
+[   76.385446] usb usb4: New USB device found, idVendor=1d6b, idProduct=0001, bcdDevice= 5.10
+[   76.385468] usb usb4: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+[   76.385487] usb usb4: Product: Generic Platform OHCI controller
+[   76.385506] usb usb4: Manufacturer: Linux 5.10.160-rockchip-rk3588 ohci_hcd
+[   76.385523] usb usb4: SerialNumber: fc8c0000.usb
+[   76.391834] hub 4-0:1.0: USB hub found
+[   76.392320] hub 4-0:1.0: 1 port detected
+[   76.402621] phy phy-fd5d4000.syscon:usb2-phy@4000.3: illegal mode
+[   76.402653] xhci-hcd xhci-hcd.12.auto: xHCI Host Controller
+[   76.402820] xhci-hcd xhci-hcd.12.auto: new USB bus registered, assigned bus number 5
+[   76.404882] xhci-hcd xhci-hcd.12.auto: hcc params 0x0220fe64 hci version 0x110 quirks 0x0000200002010010
+[   76.405301] xhci-hcd xhci-hcd.12.auto: irq 172, io mem 0xfc400000
+[   76.409765] usb usb5: New USB device found, idVendor=1d6b, idProduct=0002, bcdDevice= 5.10
+[   76.409787] usb usb5: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+[   76.409805] usb usb5: Product: xHCI Host Controller
+[   76.409824] usb usb5: Manufacturer: Linux 5.10.160-rockchip-rk3588 xhci-hcd
+[   76.409842] usb usb5: SerialNumber: xhci-hcd.12.auto
+[   76.416132] hub 5-0:1.0: USB hub found
+[   76.416628] hub 5-0:1.0: 1 port detected
+[   76.421920] xhci-hcd xhci-hcd.12.auto: xHCI Host Controller
+[   76.422043] xhci-hcd xhci-hcd.12.auto: new USB bus registered, assigned bus number 6
+[   76.422124] xhci-hcd xhci-hcd.12.auto: Host supports USB 3.0 SuperSpeed
+[   76.422987] usb usb6: We don't know the algorithms for LPM for this host, disabling LPM.
+[   76.424981] usb usb6: New USB device found, idVendor=1d6b, idProduct=0003, bcdDevice= 5.10
+[   76.425003] usb usb6: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+[   76.425020] usb usb6: Product: xHCI Host Controller
+[   76.425039] usb usb6: Manufacturer: Linux 5.10.160-rockchip-rk3588 xhci-hcd
+[   76.425056] usb usb6: SerialNumber: xhci-hcd.12.auto
+[   76.431630] hub 6-0:1.0: USB hub found
+[   76.432126] hub 6-0:1.0: 1 port detected
+[   76.438274] usbcore: registered new interface driver cdc_acm
+[   76.438288] cdc_acm: USB Abstract Control Model driver for USB modems and ISDN adapters
+[   76.440197] usbcore: registered new interface driver uas
+[   76.441045] usbcore: registered new interface driver usb-storage
+[   76.448073] usbcore: registered new interface driver xpad
+[   76.450167] usbcore: registered new interface driver usbtouchscreen
+[   76.451840] .. rk pwm remotectl v2.0 init
+[   76.454383] input: febf0030.pwm as /devices/platform/febf0030.pwm/input/input0
+[   76.458691] remotectl-pwm febf0030.pwm: pwm version is 0x2130000
+[   76.459142] remotectl-pwm febf0030.pwm: Controller support pwrkey capture
+[   76.465148] input: rk805 pwrkey as /devices/platform/feb20000.spi/spi_master/spi2/spi2.0/rk805-pwrkey.10.auto/input/input1
+[   76.470002] i2c /dev entries driver
+[   76.489442] rk860-regulator 0-0042: Looking up vin-supply from device tree
+[   76.489773] vdd_cpu_big0_s0: supplied by vcc5v0_sys
+[   76.489868] vcc5v0_sys: could not add device link regulator.37: -ENOENT
+[   76.495154] vdd_cpu_big0_s0: 550 <--> 1050 mV at 800 mV, enabled
+[   76.508223] rk860-regulator 0-0043: Looking up vin-supply from device tree
+[   76.508249] vdd_cpu_big1_s0: supplied by vcc5v0_sys
+[   76.508339] vcc5v0_sys: could not add device link regulator.38: -ENOENT
+[   76.513503] vdd_cpu_big1_s0: 550 <--> 1050 mV at 800 mV, enabled
+[   76.535374] rk860-regulator 1-0042: Looking up vin-supply from device tree
+[   76.535401] vdd_npu_s0: supplied by vcc5v0_sys
+[   76.535490] vcc5v0_sys: could not add device link regulator.39: -ENOENT
+[   76.540523] vdd_npu_s0: 550 <--> 950 mV at 800 mV, enabled
+[   76.574009] typec_fusb302 6-0022: Looking up vbus-supply from device tree
+[   76.615109] rtc-hym8563 6-0051: rtc information is valid
+[   76.623740] rtc-hym8563 6-0051: registered as rtc0
+[   76.624198] rtc-hym8563 6-0051: setting system clock to 2021-01-01T13:42:35 UTC (1609508555)
+[   76.644766] Goodix-TS 7-0014: Looking up AVDD28-supply from device tree
+[   76.644810] Goodix-TS 7-0014: Looking up AVDD28-supply property in node /i2c@fec90000/touchscreen@14 failed
+[   76.644889] Goodix-TS 7-0014: supply AVDD28 not found, using dummy regulator
+[   76.646837] Goodix-TS 7-0014: Looking up VDDIO-supply from device tree
+[   76.646877] Goodix-TS 7-0014: Looking up VDDIO-supply property in node /i2c@fec90000/touchscreen@14 failed
+[   76.646934] Goodix-TS 7-0014: supply VDDIO not found, using dummy regulator
+[   76.669303] usb 5-1: new high-speed USB device number 2 using xhci-hcd
+[   76.739425] Goodix-TS 7-0014: i2c test failed attempt 1: -6
+[   76.766083] Goodix-TS 7-0014: i2c test failed attempt 2: -6
+[   76.792560] Goodix-TS 7-0014: I2C communication failure: -6
+[   76.804778] rkcifhw fdce0000.rkcif: Adding to iommu group 15
+[   76.813105] rkcifhw fdce0000.rkcif: No reserved memory region assign to CIF
+[   76.817647] usb 5-1: New USB device found, idVendor=05e3, idProduct=0610, bcdDevice=93.91
+[   76.817704] usb 5-1: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[   76.817752] usb 5-1: Product: USB2.1 Hub
+[   76.817800] usb 5-1: Manufacturer: GenesysLogic
+[   76.819832] rockchip-mipi-csi2-hw fdd10000.mipi0-csi2-hw: enter mipi csi2 hw probe!
+[   76.821331] rockchip-mipi-csi2-hw fdd10000.mipi0-csi2-hw: probe success, v4l2_dev:mipi0-csi2-hw!
+[   76.821898] rockchip-mipi-csi2-hw fdd20000.mipi1-csi2-hw: enter mipi csi2 hw probe!
+[   76.825317] rockchip-mipi-csi2-hw fdd20000.mipi1-csi2-hw: probe success, v4l2_dev:mipi1-csi2-hw!
+[   76.825900] rockchip-mipi-csi2-hw fdd30000.mipi2-csi2-hw: enter mipi csi2 hw probe!
+[   76.827294] rockchip-mipi-csi2-hw fdd30000.mipi2-csi2-hw: probe success, v4l2_dev:mipi2-csi2-hw!
+[   76.827848] rockchip-mipi-csi2-hw fdd40000.mipi3-csi2-hw: enter mipi csi2 hw probe!
+[   76.829276] rockchip-mipi-csi2-hw fdd40000.mipi3-csi2-hw: probe success, v4l2_dev:mipi3-csi2-hw!
+[   76.829836] rockchip-mipi-csi2-hw fdd50000.mipi4-csi2-hw: enter mipi csi2 hw probe!
+[   76.831224] rockchip-mipi-csi2-hw fdd50000.mipi4-csi2-hw: probe success, v4l2_dev:mipi4-csi2-hw!
+[   76.831772] rockchip-mipi-csi2-hw fdd60000.mipi5-csi2-hw: enter mipi csi2 hw probe!
+[   76.833193] rockchip-mipi-csi2-hw fdd60000.mipi5-csi2-hw: probe success, v4l2_dev:mipi5-csi2-hw!
+[   76.840178] rkisp_hw fdcb0000.rkisp: Adding to iommu group 14
+[   76.845009] rkisp_hw fdcb0000.rkisp: is_thunderboot: 0
+[   76.845031] rkisp_hw fdcb0000.rkisp: Missing rockchip,grf property
+[   76.845411] rkisp_hw fdcb0000.rkisp: max input:0x0@0fps
+[   76.847112] rkisp_hw fdcb0000.rkisp: no find phandle sram
+[   76.855835] usbcore: registered new interface driver uvcvideo
+[   76.855884] USB Video Class driver (1.1.1)
+[   76.871788] cpu cpu0: Looking up cpu-supply from device tree
+[   76.875641] cpu cpu0: bin=0
+[   76.875967] cpu cpu0: leakage=9
+[   76.876117] cpu cpu0: Looking up cpu-supply from device tree
+[   76.878694] hub 5-1:1.0: USB hub found
+[   76.879043] cpu cpu0: pvtm=1452
+[   76.879951] hub 5-1:1.0: 4 ports detected
+[   76.880477] cpu cpu0: pvtm-volt-sel=2
+[   76.880831] cpu cpu0: Looking up cpu-supply from device tree
+[   76.882254] cpu cpu0: Looking up mem-supply from device tree
+[   76.883889] cpu cpu4: Looking up cpu-supply from device tree
+[   76.888244] cpu cpu4: bin=0
+[   76.888546] cpu cpu4: leakage=7
+[   76.888687] cpu cpu4: Looking up cpu-supply from device tree
+[   76.897054] cpu cpu4: pvtm=1675
+[   76.902501] cpu cpu4: pvtm-volt-sel=3
+[   76.902974] cpu cpu4: Looking up cpu-supply from device tree
+[   76.904728] cpu cpu4: Looking up mem-supply from device tree
+[   76.906656] cpu cpu6: Looking up cpu-supply from device tree
+[   76.911037] cpu cpu6: bin=0
+[   76.911339] cpu cpu6: leakage=8
+[   76.911477] cpu cpu6: Looking up cpu-supply from device tree
+[   76.921638] cpu cpu6: pvtm=1683
+[   76.927171] cpu cpu6: pvtm-volt-sel=4
+[   76.927511] cpu cpu6: Looking up cpu-supply from device tree
+[   76.929246] cpu cpu6: Looking up mem-supply from device tree
+[   76.948875] cpu cpu0: avs=0
+[   76.956703] usb 6-1: new SuperSpeed Gen 1 USB device number 2 using xhci-hcd
+[   76.975230] cpu cpu4: avs=0
+[   76.981521] usb 6-1: New USB device found, idVendor=05e3, idProduct=0620, bcdDevice=93.91
+[   76.981579] usb 6-1: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[   76.981626] usb 6-1: Product: USB3.2 Hub
+[   76.981675] usb 6-1: Manufacturer: GenesysLogic
+[   77.001542] cpu cpu6: avs=0
+[   77.003126] cpu cpu0: EM: OPP:816000 is inefficient
+[   77.003146] cpu cpu0: EM: OPP:600000 is inefficient
+[   77.006279] cpu cpu0: EM: created perf domain
+[   77.006771] cpu cpu0: l=10000 h=85000 hyst=5000 l_limit=0 h_limit=1608000000 h_table=0
+[   77.012359] cpu cpu4: EM: OPP:2304000 is inefficient
+[   77.012379] cpu cpu4: EM: OPP:816000 is inefficient
+[   77.012397] cpu cpu4: EM: OPP:600000 is inefficient
+[   77.017966] cpu cpu4: EM: created perf domain
+[   77.018322] cpu cpu4: l=10000 h=85000 hyst=5000 l_limit=0 h_limit=2208000000 h_table=0
+[   77.019659] hub 6-1:1.0: USB hub found
+[   77.020850] hub 6-1:1.0: 4 ports detected
+[   77.032310] cpu cpu6: EM: OPP:2304000 is inefficient
+[   77.032330] cpu cpu6: EM: OPP:816000 is inefficient
+[   77.032347] cpu cpu6: EM: OPP:600000 is inefficient
+[   77.037617] cpu cpu6: EM: created perf domain
+[   77.042808] cpu cpu6: l=10000 h=85000 hyst=5000 l_limit=0 h_limit=2208000000 h_table=0
+[   77.069926] sdhci: Secure Digital Host Controller Interface driver
+[   77.069933] sdhci: Copyright(c) Pierre Ossman
+[   77.069939] Synopsys Designware Multimedia Card Interface Driver
+[   77.071663] sdhci-pltfm: SDHCI platform and OF driver helper
+[   77.077089] dwmmc_rockchip fe2c0000.mmc: No normal pinctrl state
+[   77.077116] dwmmc_rockchip fe2c0000.mmc: No idle pinctrl state
+[   77.077591] dwmmc_rockchip fe2c0000.mmc: IDMAC supports 32-bit address mode.
+[   77.077917] dwmmc_rockchip fe2c0000.mmc: Using internal DMA controller.
+[   77.077966] dwmmc_rockchip fe2c0000.mmc: Version ID is 270a
+[   77.078576] dwmmc_rockchip fe2c0000.mmc: DW MMC controller at irq 102,32 bit host data width,256 deep fifo
+[   77.080258] dwmmc_rockchip fe2c0000.mmc: Looking up vmmc-supply from device tree
+[   77.080436] ledtrig-cpu: registered to indicate activity on CPUs
+[   77.080539] arm-scmi firmware:scmi: Failed. SCMI protocol 17 not active.
+[   77.080734] SMCCC: SOC_ID: ARCH_SOC_ID not implemented, skipping ....
+[   77.082727] sdhci-dwcmshc fe2e0000.mmc: Looking up vmmc-supply from device tree
+[   77.082791] sdhci-dwcmshc fe2e0000.mmc: Looking up vmmc-supply property in node /mmc@fe2e0000 failed
+[   77.084330] cryptodev: driver 1.12 loaded.
+[   77.084630] hid: raw HID events driver (C) Jiri Kosina
+[   77.085748] usbcore: registered new interface driver usbhid
+[   77.085754] usbhid: USB HID core driver
+[   77.086945] dwmmc_rockchip fe2c0000.mmc: Looking up vqmmc-supply from device tree
+[   77.087602] ashmem: initialized
+[   77.087636] sdhci-dwcmshc fe2e0000.mmc: Looking up vqmmc-supply from device tree
+[   77.087711] sdhci-dwcmshc fe2e0000.mmc: Looking up vqmmc-supply property in node /mmc@fe2e0000 failed
+[   77.098320] rockchip-saradc fec10000.saradc: Looking up vref-supply from device tree
+[   77.106292] optee: probing for conduit method.
+[   77.106301] optee: api uid mismatch
+[   77.106351] optee: probe of firmware:optee failed with error -22
+[   77.109426] usbcore: registered new interface driver snd-usb-audio
+[   77.109865] mmc_host mmc0: Bus speed (slot 0) = 400000Hz (slot req 400000Hz, actual 400000HZ div = 0)
+[   77.122879] mmc1: SDHCI controller on fe2e0000.mmc [fe2e0000.mmc] using ADMA
+[   77.123674] rockchip-i2s-tdm fddf0000.i2s: CLK-ALWAYS-ON: mclk: 12288000, bclk: 3072000, fsync: 48000
+[   77.125928] rockchip-pm-domain fd8d8000.power-management:power-controller: Looking up audio-supply from device tree
+[   77.125985] rockchip-pm-domain fd8d8000.power-management:power-controller: Looking up audio-supply property in node /power-management@fd8d8000/power-controller failed
+[   77.129152] rockchip-i2s-tdm fddf4000.i2s: CLK-ALWAYS-ON: mclk: 12288000, bclk: 3072000, fsync: 48000
+[   77.138989] debugfs: File 'Capture' in directory 'dapm' already present!
+[   77.143312] input: rockchip,dp0 rockchip,dp0 as /devices/platform/dp0-sound/sound/card0/input2
+[   77.151131] input: rockchip-hdmi0 rockchip-hdmi0 as /devices/platform/hdmi0-sound/sound/card1/input3
+[   77.158191] input: rockchip-hdmi1 rockchip-hdmi1 as /devices/platform/hdmi1-sound/sound/card2/input4
+[   77.163378] input: headset-keys as /devices/platform/es8388-sound/input/input5
+[   77.176963] ES8323 7-0011: ASoC: error at soc_component_write_no_lock on ES8323.7-0011: -5
+[   77.195427] vccio_sd_s0: ramp_delay not set
+[   77.208472] mmc_host mmc0: Bus speed (slot 0) = 148500000Hz (slot req 150000000Hz, actual 148500000HZ div = 0)
+[   77.240787] input: rockchip,es8388 Headset as /devices/platform/es8388-sound/sound/card3/input6
+[   77.245735] Initializing XFRM netlink socket
+[   77.245812] NET: Registered protocol family 17
+[   77.247667] [BT_RFKILL]: Enter rfkill_rk_init
+[   77.247678] [WLAN_RFKILL]: Enter rfkill_wlan_init
+[   77.249570] Key type dns_resolver registered
+[   77.251409] dwmmc_rockchip fe2c0000.mmc: Successfully tuned phase to 221
+[   77.251601] mmc0: new ultra high speed SDR104 SDHC card at address 544c
+[   77.255206] gc5035 3-0037: driver version: 00.01.05
+[   77.255986] gc5035 3-0037: Looking up avdd-supply from device tree
+[   77.256028] gc5035 3-0037: Looking up avdd-supply property in node /i2c@feab0000/gc5035@37 failed
+[   77.256096] gc5035 3-0037: supply avdd not found, using dummy regulator
+[   77.257410] gc5035 3-0037: Looking up dovdd-supply from device tree
+[   77.257449] gc5035 3-0037: Looking up dovdd-supply property in node /i2c@feab0000/gc5035@37 failed
+[   77.257496] gc5035 3-0037: supply dovdd not found, using dummy regulator
+[   77.257978] gc5035 3-0037: Looking up dvdd-supply from device tree
+[   77.258015] gc5035 3-0037: Looking up dvdd-supply property in node /i2c@feab0000/gc5035@37 failed
+[   77.258061] gc5035 3-0037: supply dvdd not found, using dummy regulator
+[   77.258538] gc5035 3-0037: lane_num(2)  pixel_rate(175200000)
+[   77.258576] gc5035 3-0037: could not get default pinstate
+[   77.258589] gc5035 3-0037: could not get sleep pinstate
+[   77.262721] gc5035 3-0037: gc5035 read reg:0xf0 failed !
+[   77.263005] gc5035 3-0037: gc5035 read reg:0xf1 failed !
+[   77.263024] gc5035 3-0037: Unexpected sensor id(000000), ret(-6)
+[   77.263052] gc5035 3-0037: free_gpio(1303) enter!
+[   77.263066] gc5035 3-0037: free gpio(52)!
+[   77.263109] gc5035 3-0037: free gpio(61)!
+[   77.269638] registered taskstats version 1
+[   77.269726] Loading compiled-in X.509 certificates
+[   77.272175] kmemleak: Kernel memory leak detector initialized (mem pool available: 23592)
+[   77.272405] kmemleak: Automatic memory scanning thread started
+[   77.283150] mmcblk0: mmc0:544c MSSD0 29.2 GiB 
+[   77.291653] Btrfs loaded, crc32c=crc32c-generic
+[   77.292120] pstore: Using crash dump compression: deflate
+[   77.294027] rga3_core0 fdb60000.rga: Adding to iommu group 2
+[   77.297411] rga: rga3_core0, irq = 36, match scheduler
+[   77.299429] rga: rga3_core0 hardware loaded successfully, hw_version:3.0.76831.
+[   77.299541] rga: rga3_core0 probe successfully
+[   77.301104] rga3_core1 fdb70000.rga: Adding to iommu group 3
+[   77.304389] rga: rga3_core1, irq = 37, match scheduler
+[   77.306384] rga: rga3_core1 hardware loaded successfully, hw_version:3.0.76831.
+[   77.306498] rga: rga3_core1 probe successfully
+[   77.306554]  mmcblk0: p1 p2
+[   77.308451] rga: rga2, irq = 38, match scheduler
+[   77.312642] rga: rga2 hardware loaded successfully, hw_version:3.2.63318.
+[   77.312664] rga: rga2 probe successfully
+[   77.313681] rga_iommu: IOMMU binding successfully, default mapping core[0x1]
+[   77.315068] rga: Module initialized. v1.3.0
+
+[   77.315086] ********************************************************************
+[   77.315094] **     NOTICE NOTICE NOTICE NOTICE NOTICE NOTICE NOTICE           **
+[   77.315102] **                                                                **
+[   77.315110] **  WRITEABLE clk DebugFS SUPPORT HAS BEEN ENABLED IN THIS KERNEL **
+[   77.315118] **                                                                **
+[   77.315125] ** This means that this kernel is built to expose clk operations  **
+[   77.315134] ** such as parent or rate setting, enabling, disabling, etc.      **
+[   77.315141] ** to userspace, which may compromise security on your system.    **
+[   77.315149] **                                                                **
+[   77.315157] ** If you see this message and you are not debugging the          **
+[   77.315164] ** kernel, report this immediately to your vendor!                **
+[   77.315172] **                                                                **
+[   77.315179] **     NOTICE NOTICE NOTICE NOTICE NOTICE NOTICE NOTICE           **
+[   77.315187] ********************************************************************
+[   77.639773] reg-fixed-voltage pcie20-avdd0v85: Looking up vin-supply from device tree
+[   77.640172] pcie20_avdd0v85: supplied by vdd_0v85_s0
+[   77.640295] vdd_0v85_s0: could not add device link regulator.40: -ENOENT
+[   77.640501] rockchip-pm-domain fd8d8000.power-management:power-controller: Looking up gpu-supply from device tree
+[   77.640658] rockchip-pm-domain fd8d8000.power-management:power-controller: Looking up gpu-supply property in node /power-management@fd8d8000/power-controller failed
+[   77.640891] mali fb000000.gpu: Kernel DDK version g18p0-01eac0
+[   77.641451] pcie20_avdd0v85: 850 mV, enabled
+[   77.641691] mali fb000000.gpu: Looking up mali-supply from device tree
+[   77.644014] mali fb000000.gpu: Looking up mem-supply from device tree
+[   77.645539] mali fb000000.gpu: Looking up mali-supply from device tree
+[   77.645888] vdd_gpu_s0: could not add device link fb000000.gpu: -EEXIST
+[   77.645907] vdd_gpu_s0: Failed to create debugfs directory
+[   77.645939] mali fb000000.gpu: Looking up mem-supply from device tree
+[   77.645982] reg-fixed-voltage pcie20-avdd0v85: pcie20_avdd0v85 supplying 850000uV
+[   77.646241] vdd_gpu_s0: could not add device link fb000000.gpu: -EEXIST
+[   77.646260] vdd_gpu_s0: Failed to create debugfs directory
+[   77.647953] reg-fixed-voltage pcie20-avdd1v8: Looking up vin-supply from device tree
+[   77.648190] pcie20_avdd1v8: supplied by avcc_1v8_s0
+[   77.648240] mali fb000000.gpu: Looking up mali-supply from device tree
+[   77.648299] avcc_1v8_s0: could not add device link regulator.41: -ENOENT
+[   77.648577] vdd_gpu_s0: could not add device link fb000000.gpu: -EEXIST
+[   77.648596] vdd_gpu_s0: Failed to create debugfs directory
+[   77.652602] rk-pcie fe150000.pcie: PCIe Link Fail
+[   77.652629] rk-pcie fe150000.pcie: failed to initialize host
+[   77.653295] pcie20_avdd1v8: 1800 mV, enabled
+[   77.654228] mali fb000000.gpu: bin=0
+[   77.654683] mali fb000000.gpu: leakage=15
+[   77.654935] mali fb000000.gpu: Looking up mali-supply from device tree
+[   77.655177] debugfs: Directory 'fb000000.gpu-mali' with parent 'vdd_gpu_s0' already present!
+[   77.656538] rockchip-pm-domain fd8d8000.power-management:power-controller: Looking up pcie-supply from device tree
+[   77.656692] rockchip-pm-domain fd8d8000.power-management:power-controller: Looking up pcie-supply property in node /power-management@fd8d8000/power-controller failed
+[   77.658860] mali fb000000.gpu: pvtm=882
+[   77.659715] mali fb000000.gpu: pvtm-volt-sel=3
+[   77.662021] reg-fixed-voltage pcie20-avdd1v8: pcie20_avdd1v8 supplying 1800000uV
+[   77.663952] reg-fixed-voltage pcie30-avdd0v75: Looking up vin-supply from device tree
+[   77.664157] pcie30_avdd0v75: supplied by avdd_0v75_s0
+[   77.664265] avdd_0v75_s0: could not add device link regulator.42: -ENOENT
+[   77.673197] pcie30_avdd0v75: 750 mV, enabled
+[   77.676844] reg-fixed-voltage pcie30-avdd0v75: pcie30_avdd0v75 supplying 750000uV
+[   77.678786] reg-fixed-voltage pcie30-avdd1v8: Looking up vin-supply from device tree
+[   77.678852] pcie30_avdd1v8: supplied by avcc_1v8_s0
+[   77.678957] avcc_1v8_s0: could not add device link regulator.43: -ENOENT
+[   77.681852] mali fb000000.gpu: avs=0
+[   77.682228] W : [File] : drivers/gpu/arm/bifrost/platform/rk/mali_kbase_config_rk.c; [Line] : 143; [Func] : kbase_platform_rk_init(); power-off-delay-ms not available.
+[   77.682731] rk-pcie fe170000.pcie: PCIe Link Fail
+[   77.682758] rk-pcie fe170000.pcie: failed to initialize host
+[   77.683201] pcie30_avdd1v8: 1800 mV, enabled
+[   77.691244] mali fb000000.gpu: r0p0 status 5 not found in HW issues table;
+[   77.691274] mali fb000000.gpu: falling back to closest match: r0p0 status 0
+[   77.691298] mali fb000000.gpu: Execution proceeding normally with fallback match
+[   77.691332] mali fb000000.gpu: GPU identified as 0x7 arch 10.8.6 r0p0 status 0
+[   77.694837] mali fb000000.gpu: No priority control manager is configured
+[   77.695959] reg-fixed-voltage pcie30-avdd1v8: pcie30_avdd1v8 supplying 1800000uV
+[   77.698513] rockchip-dmc dmc: Looking up center-supply from device tree
+[   77.698821] mali fb000000.gpu: No memory group manager is configured
+[   77.700483] mali fb000000.gpu: Protected memory allocator not available
+[   77.702593] rockchip-dmc dmc: Looking up mem-supply from device tree
+[   77.705668] mali fb000000.gpu: Capping CSF_FIRMWARE_TIMEOUT to CSF_FIRMWARE_PING_TIMEOUT
+[   77.707402] rockchip-dmc dmc: Looking up center-supply from device tree
+[   77.707580] vdd_ddr_s0: could not add device link dmc: -EEXIST
+[   77.707592] vdd_ddr_s0: Failed to create debugfs directory
+[   77.707762] rockchip-dmc dmc: Looking up mem-supply from device tree
+[   77.707939] vdd_log_s0: could not add device link dmc: -EEXIST
+[   77.707951] vdd_log_s0: Failed to create debugfs directory
+[   77.708680] rockchip-dmc dmc: bin=0
+[   77.708969] rockchip-dmc dmc: leakage=32
+[   77.709040] rockchip-dmc dmc: leakage-volt-sel=1
+[   77.709090] rockchip-dmc dmc: soc version=0, speed=1
+[   77.713192] mali fb000000.gpu: l=10000 h=85000 hyst=5000 l_limit=0 h_limit=800000000 h_table=0
+[   77.715443] rockchip-dmc dmc: avs=0
+[   77.715472] rockchip-dmc dmc: current ATF version 0x100
+[   77.716213] rockchip-dmc dmc: there is no available frequencies!
+[   77.716229] rockchip-dmc dmc: cannot get frequency info
+[   77.717180] rockchip-dmc: probe of dmc failed with error -1
+[   77.721049] input: adc-keys as /devices/platform/adc-keys/input/input7
+[   77.726580] mali fb000000.gpu: Probed as mali0
+[   77.739399] rockchip-pm-domain fd8d8000.power-management:power-controller: Looking up sdio-supply from device tree
+[   77.739714] rockchip-pm-domain fd8d8000.power-management:power-controller: Looking up sdio-supply property in node /power-management@fd8d8000/power-controller failed
+[   77.745196] rockchip-pm-domain fd8d8000.power-management:power-controller: Looking up gmac-supply from device tree
+[   77.745254] rockchip-pm-domain fd8d8000.power-management:power-controller: Looking up gmac-supply property in node /power-management@fd8d8000/power-controller failed
+[   77.750474] rockchip-pm-domain fd8d8000.power-management:power-controller: Looking up npu-supply from device tree
+[   77.750527] rockchip-pm-domain fd8d8000.power-management:power-controller: Looking up npu-supply property in node /power-management@fd8d8000/power-controller failed
+[   77.760200] RKNPU fdab0000.npu: Adding to iommu group 0
+[   77.767310] RKNPU fdab0000.npu: RKNPU: rknpu iommu is enabled, using iommu mode
+[   77.768922] RKNPU fdab0000.npu: Looking up rknpu-supply from device tree
+[   77.770482] RKNPU fdab0000.npu: Looking up mem-supply from device tree
+[   77.771357] RKNPU fdab0000.npu: can't request region for resource [mem 0xfdab0000-0xfdabffff]
+[   77.771599] RKNPU fdab0000.npu: can't request region for resource [mem 0xfdac0000-0xfdacffff]
+[   77.771795] RKNPU fdab0000.npu: can't request region for resource [mem 0xfdad0000-0xfdadffff]
+[   77.774492] [drm] Initialized rknpu 0.9.8 20240828 for fdab0000.npu on minor 1
+[   77.778147] rockchip-pm-domain fd8d8000.power-management:power-controller: Looking up nputop-supply from device tree
+[   77.778215] rockchip-pm-domain fd8d8000.power-management:power-controller: Looking up nputop-supply property in node /power-management@fd8d8000/power-controller failed
+[   77.778326] rockchip-pm-domain fd8d8000.power-management:power-controller: Looking up npu1-supply from device tree
+[   77.778391] rockchip-pm-domain fd8d8000.power-management:power-controller: Looking up npu1-supply property in node /power-management@fd8d8000/power-controller failed
+[   77.778480] rockchip-pm-domain fd8d8000.power-management:power-controller: Looking up npu2-supply from device tree
+[   77.778545] rockchip-pm-domain fd8d8000.power-management:power-controller: Looking up npu2-supply property in node /power-management@fd8d8000/power-controller failed
+[   77.778839] RKNPU fdab0000.npu: Looking up rknpu-supply from device tree
+[   77.778982] vdd_npu_s0: could not add device link fdab0000.npu: -EEXIST
+[   77.778990] vdd_npu_s0: Failed to create debugfs directory
+[   77.779548] RKNPU fdab0000.npu: Looking up mem-supply from device tree
+[   77.779688] vdd_npu_s0: could not add device link fdab0000.npu: -EEXIST
+[   77.779696] vdd_npu_s0: Failed to create debugfs directory
+[   77.780982] RKNPU fdab0000.npu: Looking up rknpu-supply from device tree
+[   77.781120] vdd_npu_s0: could not add device link fdab0000.npu: -EEXIST
+[   77.781127] vdd_npu_s0: Failed to create debugfs directory
+[   77.785517] RKNPU fdab0000.npu: RKNPU: bin=0
+[   77.785805] RKNPU fdab0000.npu: leakage=8
+[   77.786178] RKNPU fdab0000.npu: Looking up rknpu-supply from device tree
+[   77.786357] debugfs: Directory 'fdab0000.npu-rknpu' with parent 'vdd_npu_s0' already present!
+[   77.796661] RKNPU fdab0000.npu: pvtm=873
+[   77.804791] RKNPU fdab0000.npu: pvtm-volt-sel=3
+[   77.818002] RKNPU fdab0000.npu: avs=0
+[   77.819826] RKNPU fdab0000.npu: l=10000 h=85000 hyst=5000 l_limit=0 h_limit=800000000 h_table=0
+[   77.832344] RKNPU fdab0000.npu: failed to find power_model node
+[   77.832389] RKNPU fdab0000.npu: RKNPU: failed to initialize power model
+[   77.832407] RKNPU fdab0000.npu: RKNPU: failed to get dynamic-coefficient
+[   77.840442] cfg80211: Loading compiled-in X.509 certificates for regulatory database
+[   77.917527] cfg80211: Loaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'
+[   77.939726] rockchip-pm rockchip-suspend: not set pwm-regulator-config
+[   77.942446] rockchip-suspend not set sleep-mode-config for mem-lite
+[   77.942476] rockchip-suspend not set wakeup-config for mem-lite
+[   77.942878] rockchip-suspend not set sleep-mode-config for mem-ultra
+[   77.942908] rockchip-suspend not set wakeup-config for mem-ultra
+[   77.965654] I : [File] : drivers/gpu/arm/mali400/mali/linux/mali_kernel_linux.c; [Line] : 406; [Func] : mali_module_init(); svn_rev_string_from_arm of this mali_ko is '', rk_ko_ver is '5', built at '18:30:48', on 'Nov 20 2026'.
+[   77.968638] Mali: 
+[   77.968653] Mali device driver loaded
+[   77.968677] ALSA device list:
+[   77.968695]   #0: rockchip,dp0
+[   77.968713]   #1: rockchip-hdmi0
+[   77.968730]   #2: rockchip-hdmi1
+[   77.968748]   #3: rockchip,es8388
+[   78.146781] Freeing unused kernel memory: 17728K
+[   78.164199] Run /init as init process
+[   78.164208]   with arguments:
+[   78.164215]     /init
+[   78.164220]   with environment:
+[   78.164226]     HOME=/
+[   78.164232]     TERM=linux
+[   78.164238]     splash=verbose
+[   78.164245]     ubootpart=1af5d396-7e1f-7e40-bb91-af7c495a0115
+[   78.164251]     cgroup_enable=memory
+[   78.164257]     cgroup_memory=1
+[   80.342718] vendor storage:20190527 ret = -1
+[   80.880827] r8125 2.5Gigabit Ethernet driver 9.009.00-NAPI-RSS loaded
+[   80.881047] r8125 0003:31:00.0: enabling device (0000 -> 0003)
+[   80.924074] r8125: This product is covered by one or more of the following patents: US6,570,884, US6,115,776, and US6,327,625.
+[   80.927353] r8125  Copyright (C) 2022 Realtek NIC software team <nicfae@realtek.com> 
+                This program comes with ABSOLUTELY NO WARRANTY; for details, please see <http://www.gnu.org/licenses/>. 
+                This is free software, and you are welcome to redistribute it under certain conditions; see <http://www.gnu.org/licenses/>. 
+[   80.927894] r8125 2.5Gigabit Ethernet driver 9.009.00-NAPI-RSS loaded
+[   80.928127] r8125 0004:41:00.0: enabling device (0000 -> 0003)
+[   80.962677] r8125: This product is covered by one or more of the following patents: US6,570,884, US6,115,776, and US6,327,625.
+[   80.965292] r8125  Copyright (C) 2022 Realtek NIC software team <nicfae@realtek.com> 
+                This program comes with ABSOLUTELY NO WARRANTY; for details, please see <http://www.gnu.org/licenses/>. 
+                This is free software, and you are welcome to redistribute it under certain conditions; see <http://www.gnu.org/licenses/>. 
+[   81.080786] r8125 0003:31:00.0 enP3p49s0: renamed from eth0
+[   81.144019] r8125 0004:41:00.0 enP4p65s0: renamed from eth1
+[   84.298742] EXT4-fs (mmcblk0p2): mounted filesystem with writeback data mode. Opts: (null)
+[   85.636430] systemd[1]: System time before build time, advancing clock.
+[   85.973327] NET: Registered protocol family 10
+[   85.988696] Segment Routing with IPv6
+[   86.071753] systemd[1]: systemd 249.11-0ubuntu3.12 running in system mode (+PAM +AUDIT +SELINUX +APPARMOR +IMA +SMACK +SECCOMP +GCRYPT +GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 -IDN +IPTC +KMOD +LIBCRYPTSETUP +LIBFDISK +PCRE2 -PWQUALITY -P11KIT -QRENCODE +BZIP2 +LZ4 +XZ +ZLIB +ZSTD -XKBCOMMON +UTMP +SYSVINIT default-hierarchy=unified)
+[   86.075510] systemd[1]: Detected architecture arm64.
+[   86.086625] systemd[1]: Hostname set to <orangepi5plus>.
+[   86.900730] systemd[1]: Configuration file /run/systemd/system/netplan-ovs-cleanup.service is marked world-inaccessible. This has no effect as configuration data is accessible via APIs without restrictions. Proceeding anyway.
+[   87.300072] systemd[1]: Queued start job for default target Graphical Interface.
+[   87.331041] systemd[1]: Created slice Slice /system/modprobe.
+[   87.338847] systemd[1]: Created slice Slice /system/serial-getty.
+[   87.352993] systemd[1]: Created slice Slice /system/systemd-fsck.
+[   87.360066] systemd[1]: Created slice User and Session Slice.
+[   87.361028] systemd[1]: Started Forward Password Requests to Wall Directory Watch.
+[   87.363531] systemd[1]: Set up automount Arbitrary Executable File Formats File System Automount Point.
+[   87.363861] systemd[1]: Reached target Slice Units.
+[   87.364007] systemd[1]: Reached target Swaps.
+[   87.364145] systemd[1]: Reached target System Time Set.
+[   87.364375] systemd[1]: Reached target Local Verity Protected Volumes.
+[   87.500054] systemd[1]: Listening on RPCbind Server Activation Socket.
+[   87.502437] systemd[1]: Listening on Syslog Socket.
+[   87.504603] systemd[1]: Listening on fsck to fsckd communication Socket.
+[   87.505969] systemd[1]: Listening on initctl Compatibility Named Pipe.
+[   87.509605] systemd[1]: Listening on Journal Audit Socket.
+[   87.511835] systemd[1]: Listening on Journal Socket (/dev/log).
+[   87.514545] systemd[1]: Listening on Journal Socket.
+[   87.529126] systemd[1]: Listening on udev Control Socket.
+[   87.532583] systemd[1]: Listening on udev Kernel Socket.
+[   87.561651] systemd[1]: Mounting Huge Pages File System...
+[   87.582854] systemd[1]: Mounting POSIX Message Queue File System...
+[   87.599360] systemd[1]: Mounting Kernel Debug File System...
+[   87.626610] systemd[1]: Mounting Kernel Trace File System...
+[   87.627095] systemd[1]: Condition check resulted in Kernel Module supporting RPCSEC_GSS being skipped.
+[   87.642088] systemd[1]: Starting Restore / save the current clock...
+[   87.656714] systemd[1]: Starting Set the console keyboard layout...
+[   87.673480] systemd[1]: Starting Create List of Static Device Nodes...
+[   87.685641] systemd[1]: Starting Load Kernel Module configfs...
+[   87.697255] systemd[1]: Starting Load Kernel Module drm...
+[   87.708744] systemd[1]: Starting Load Kernel Module efi_pstore...
+[   87.721236] systemd[1]: Starting Load Kernel Module fuse...
+[   87.735352] systemd[1]: Started Nameserver information manager.
+[   87.736738] systemd[1]: Reached target Preparation for Network.
+[   87.737162] systemd[1]: Condition check resulted in File System Check on Root Device being skipped.
+[   87.752948] systemd[1]: Starting Load Kernel Modules...
+[   87.766888] systemd[1]: Starting Remount Root and Kernel File Systems...
+[   87.779620] fuse: init (API version 7.32)
+[   87.781887] systemd[1]: Starting Coldplug All udev Devices...
+[   87.829957] systemd[1]: Mounted Huge Pages File System.
+[   87.831424] systemd[1]: Mounted POSIX Message Queue File System.
+[   87.832821] systemd[1]: Mounted Kernel Debug File System.
+[   87.834284] systemd[1]: Mounted Kernel Trace File System.
+[   87.840125] EXT4-fs (mmcblk0p2): re-mounted. Opts: commit=600,errors=remount-ro
+[   87.840531] systemd[1]: Finished Restore / save the current clock.
+[   87.848959] systemd[1]: Finished Create List of Static Device Nodes.
+[   87.855359] systemd[1]: modprobe@configfs.service: Deactivated successfully.
+[   87.858621] systemd[1]: Finished Load Kernel Module configfs.
+[   87.861662] systemd[1]: modprobe@drm.service: Deactivated successfully.
+[   87.865093] systemd[1]: Finished Load Kernel Module drm.
+[   87.868139] systemd[1]: modprobe@efi_pstore.service: Deactivated successfully.
+[   87.871387] systemd[1]: Finished Load Kernel Module efi_pstore.
+[   87.874367] systemd[1]: modprobe@fuse.service: Deactivated successfully.
+[   87.877598] systemd[1]: Finished Load Kernel Module fuse.
+[   87.887774] systemd[1]: Finished Load Kernel Modules.
+[   87.893361] systemd[1]: Finished Remount Root and Kernel File Systems.
+[   87.950771] systemd[1]: Mounting FUSE Control File System...
+[   87.964968] systemd[1]: Mounting Kernel Configuration File System...
+[   87.981320] systemd[1]: Starting Platform Persistent Storage Archival...
+[   87.994776] systemd[1]: Starting Load/Save Random Seed...
+[   88.012437] systemd[1]: Starting Apply Kernel Variables...
+[   88.028562] systemd[1]: Starting Create System Users...
+[   88.035421] systemd[1]: Mounted FUSE Control File System.
+[   88.036870] systemd[1]: Mounted Kernel Configuration File System.
+[   88.061466] systemd[1]: Finished Platform Persistent Storage Archival.
+[   88.076290] systemd[1]: Finished Load/Save Random Seed.
+[   88.077658] systemd[1]: Condition check resulted in First Boot Complete being skipped.
+[   88.124250] systemd[1]: Finished Create System Users.
+[   88.140626] systemd[1]: Starting Create Static Device Nodes in /dev...
+[   88.146666] systemd[1]: Finished Apply Kernel Variables.
+[   88.240773] systemd[1]: Finished Create Static Device Nodes in /dev.
+[   88.263754] systemd[1]: Starting Rule-based Manager for Device Events and Files...
+[   88.305979] systemd[1]: Finished Set the console keyboard layout.
+[   88.307288] systemd[1]: Reached target Preparation for Local File Systems.
+[   88.332356] systemd[1]: Mounting /tmp...
+[   88.394645] systemd[1]: Mounted /tmp.
+[   88.488793] systemd[1]: Started Rule-based Manager for Device Events and Files.
+[   90.324845] systemd[1]: Created slice Slice /system/systemd-backlight.
+[   90.339615] systemd[1]: Starting Load/Save Screen Backlight Brightness of backlight:backlight...
+[   90.396267] systemd[1]: Finished Load/Save Screen Backlight Brightness of backlight:backlight.
+[   90.591305] systemd[1]: Finished Coldplug All udev Devices.
+[   90.624775] systemd[1]: Starting Helper to synchronize boot up for ifupdown...
+[   90.639874] systemd[1]: Starting Show Plymouth Boot Screen...
+[   90.658017] systemd[1]: Finished Helper to synchronize boot up for ifupdown.
+[   90.661892] systemd[1]: Condition check resulted in File System Check on Root Device being skipped.
+[   90.727811] systemd[1]: Started Show Plymouth Boot Screen.
+[   90.728877] systemd[1]: Condition check resulted in Dispatch Password Requests to Console Directory Watch when bootsplash is active being skipped.
+[   90.731715] systemd[1]: Started Forward Password Requests to Plymouth Directory Watch.
+[   90.731907] systemd[1]: Reached target Local Encrypted Volumes.
+[   90.979593] systemd[1]: Found device /dev/disk/by-uuid/79F9-65BB.
+[   90.995779] systemd[1]: Starting File System Check on /dev/disk/by-uuid/79F9-65BB...
+[   91.052369] systemd[1]: Started File System Check Daemon to report status.
+[   91.099401] systemd[1]: Found device /dev/ttyFIQ0.
+[   91.121131] pwm-fan pwm-fan: Looking up fan-supply from device tree
+[   91.121152] pwm-fan pwm-fan: Looking up fan-supply property in node /pwm-fan failed
+[   91.222801] systemd[1]: Finished File System Check on /dev/disk/by-uuid/79F9-65BB.
+[   91.241132] systemd[1]: Mounting /boot...
+[   91.288153] systemd[1]: Condition check resulted in Dispatch Password Requests to Console Directory Watch when bootsplash is active being skipped.
+[   91.288295] systemd[1]: Condition check resulted in File System Check on Root Device being skipped.
+[   91.296414] systemd[1]: Condition check resulted in Dispatch Password Requests to Console Directory Watch when bootsplash is active being skipped.
+[   91.296547] systemd[1]: Condition check resulted in File System Check on Root Device being skipped.
+[   91.300837] FAT-fs (mmcblk0p1): utf8 is not a recommended IO charset for FAT filesystems, filesystem will be case sensitive!
+[   91.316952] systemd[1]: Mounted /boot.
+[   91.317725] systemd[1]: Reached target Local File Systems.
+[   91.318065] systemd[1]: Condition check resulted in Load AppArmor profiles being skipped.
+[   91.335033] systemd[1]: Starting Set console font and keymap...
+[   91.364280] systemd[1]: Starting Raise network interfaces...
+[   91.381961] systemd[1]: Starting Orange Pi ZRAM config...
+[   91.401833] systemd[1]: Starting Tell Plymouth To Write Out Runtime Data...
+[   91.403087] systemd[1]: Condition check resulted in RPC security service for NFS server being skipped.
+[   91.403491] systemd[1]: Condition check resulted in Mark the need to relabel after reboot being skipped.
+[   91.424353] systemd[1]: Starting Set Up Additional Binary Formats...
+[   91.424907] systemd[1]: Condition check resulted in Store a System Token in an EFI Variable being skipped.
+[   91.425248] systemd[1]: Condition check resulted in Commit a transient machine-id on disk being skipped.
+[   91.441557] systemd[1]: Starting Manage USB device functions...
+[   91.449706] systemd[1]: Finished Set console font and keymap.
+[   91.457653] systemd[1]: Finished Tell Plymouth To Write Out Runtime Data.
+[   91.459818] systemd[1]: Received SIGRTMIN+20 from PID 329 (plymouthd).
+[   91.476225] systemd[1]: proc-sys-fs-binfmt_misc.automount: Got automount request for /proc/sys/fs/binfmt_misc, triggered by 529 (systemd-binfmt)
+[   91.491413] systemd[1]: Mounting Arbitrary Executable File Formats File System...
+[   91.536620] systemd[1]: Mounted Arbitrary Executable File Formats File System.
+[   91.549836] systemd[1]: Finished Set Up Additional Binary Formats.
+[   91.578529] systemd[1]: Reached target Hardware activated USB gadget.
+[   91.878343] systemd[1]: Listening on Load/Save RF Kill Switch Status /dev/rfkill Watch.
+[   91.900545] zram0: detected capacity change from 0 to 7154642944
+[   91.966763] Adding 6986952k swap on /dev/zram0.  Priority:5 extents:1 across:6986952k SS
+[   92.042673] zram: Added device: zram1
+[   92.762336] zram1: detected capacity change from 0 to 209715200
+[   92.896881] systemd[1]: Finished Raise network interfaces.
+[   92.937709] systemd[1]: Finished Orange Pi ZRAM config.
+[   92.960764] systemd[1]: Starting Orange Pi memory supported logging...
+[   93.248253] EXT4-fs (zram1): mounted filesystem without journal. Opts: discard
+[   93.867645] file system registered
+[   94.206470] read descriptors
+[   94.206544] read strings
+[   94.674713] android_work: did not send uevent (0 0 0000000000000000)
+[   94.794844] systemd[1]: Started Manage USB device functions.
+[  108.607699] systemd[1]: Finished Orange Pi memory supported logging.
+[  108.687555] systemd[1]: Starting Journal Service...
+[  109.486198] vcc_mipicsi0: disabling
+[  109.486223] vcc_mipicsi1: disabling
+[  109.486243] vcc_mipicsi1: disabling
+[  110.060366] systemd[1]: Started Journal Service.
+[  110.151606] systemd-journald[856]: Received client request to flush runtime journal.
+[  111.774746] dwc3 fc000000.usb: request ffffff812f757c00 was not queued to ep0out
+[  111.774919] android_work: did not send uevent (0 0 0000000000000000)
+[  111.884761] xhci-hcd xhci-hcd.15.auto: xHCI Host Controller
+[  111.884848] xhci-hcd xhci-hcd.15.auto: new USB bus registered, assigned bus number 7
+[  111.885905] xhci-hcd xhci-hcd.15.auto: hcc params 0x0220fe64 hci version 0x110 quirks 0x0000202002010010
+[  111.885981] xhci-hcd xhci-hcd.15.auto: irq 171, io mem 0xfc000000
+[  111.888134] usb usb7: New USB device found, idVendor=1d6b, idProduct=0002, bcdDevice= 5.10
+[  111.888145] usb usb7: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+[  111.888153] usb usb7: Product: xHCI Host Controller
+[  111.888161] usb usb7: Manufacturer: Linux 5.10.160-rockchip-rk3588 xhci-hcd
+[  111.888169] usb usb7: SerialNumber: xhci-hcd.15.auto
+[  111.891738] hub 7-0:1.0: USB hub found
+[  111.891976] hub 7-0:1.0: 1 port detected
+[  111.895357] xhci-hcd xhci-hcd.15.auto: xHCI Host Controller
+[  111.895420] xhci-hcd xhci-hcd.15.auto: new USB bus registered, assigned bus number 8
+[  111.895464] xhci-hcd xhci-hcd.15.auto: Host supports USB 3.0 SuperSpeed
+[  111.895880] usb usb8: We don't know the algorithms for LPM for this host, disabling LPM.
+[  111.896849] usb usb8: New USB device found, idVendor=1d6b, idProduct=0003, bcdDevice= 5.10
+[  111.896858] usb usb8: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+[  111.896866] usb usb8: Product: xHCI Host Controller
+[  111.896874] usb usb8: Manufacturer: Linux 5.10.160-rockchip-rk3588 xhci-hcd
+[  111.896882] usb usb8: SerialNumber: xhci-hcd.15.auto
+[  111.904115] hub 8-0:1.0: USB hub found
+[  111.904355] hub 8-0:1.0: 1 port detected
+[  113.297469] enP3p49s0: 0xffffffd00dbe0000, c0:74:2b:fc:1f:0e, IRQ 148
+[  113.434798] enP4p65s0: 0xffffffd00dcf0000, c0:74:2b:fc:1f:0d, IRQ 181
+[  114.423251] rknpu_fi: disagrees about version of symbol module_layout
+[  114.462779] ttyFIQ ttyFIQ0: tty_port_close_start: tty->count = 1 port count = 2
+[  119.309442] r8125: enP3p49s0: link up
+[  119.309539] IPv6: ADDRCONF(NETDEV_CHANGE): enP3p49s0: link becomes ready
+[  124.523015] ttyFIQ ttyFIQ0: tty_port_close_start: tty->count = 1 port count = 2
+
