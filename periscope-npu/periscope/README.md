@@ -5,7 +5,7 @@
 #### Prerequisites
 
 - An AArch64 toolchain
-- Android platform tools: `adb` and `fastboot`
+- `SSH` root access configured
 - Python and dependent packages: `invoke` and `prettytable`
 - Go and Syzkaller packages
 
