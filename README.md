@@ -364,7 +364,7 @@ The `DMA_CONSIST` mechanism intercepts drivers that allocate DMA buffers by usin
 
 **DMA streaming porting not possible for NPU driver**
 
-`dma_sync_single_for_cpu()` is invoked by userspace through the MEM_SYNC ioctl. The kernel driver doesn't access those buffers, so PERISCOPE cannot intercept any reads.
+`dma_sync_single_for_cpu()` is invoked by userspace through the `MEM_SYNC` ioctl. The kernel driver doesn't access those buffers, so PERISCOPE cannot intercept any reads.
 
 
 ## References
