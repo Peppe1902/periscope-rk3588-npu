@@ -358,7 +358,7 @@ dmesg | grep -iE "rknpu|version|invalid|unsupport|error|fail" | grep -viE "khwio
 **DMA CONSIST porting**
 
 The `DMA_CONSIST` mechanism intercepts drivers that allocate DMA buffers by using the standard DMA API (`dma_alloc_coherent` / `dma_alloc_attr`). However, NPU buffers are not intercepted because:
-* rknpu gets non-contiguous pages by calling `drm_gem_get_pages()` and maps them with `vmap()` at a contiguous virtual address (`kv_addr`), bypassing `dma_alloc_coherent`
+* `rknpu` gets non-contiguous pages by calling `drm_gem_get_pages()` and maps them with `vmap()` at a contiguous virtual address (`kv_addr`), bypassing `dma_alloc_coherent`
 * `kv_addr` should be armed: a hook in the DRM/GEM path is needed
 * The extension is possible, but the threat model would differ from PERISCOPE's standard threat model (malicious hardware that sends data to the driver). The task buffer is read by userspace and not by the driver, so the threat model would become a malicious userspace that sends data to the driver.
 
